@@ -1,0 +1,24 @@
+RITMO 3.8 — inventario de licencias y revisión de ilustraciones
+Revisión documental de los avisos incluidos en RITMO 3.5. No es una autorización jurídica independiente.
+
+RepDB: licencias_repdb/LICENSE-DATA.md (Free Tier v1.0). Uso personal/comercial dentro de apps con atribución visible. Prohíbe redistribuir como dataset/API, usar arte como entrada para IA generativa, y redistribuir muestras de pago. Mantener el aviso en interfaz y revisar los derechos del vídeo/animación local antes de publicar. No utilizar el catálogo como descarga de datos independiente. Se ha retirado del nuevo ZIP el CSV técnico derivado REVISION_CATALOGO.csv, que no era necesario para la ejecución; sigue en la versión anterior como material de revisión, no para redistribución pública.
+Open Exercise Illustrations: README_OPEN.md y LICENCIA_OPEN.txt, CC0 según archivos incluidos. Confirmar procedencia y revisar todas las ilustraciones e instrucciones antes de publicar.
+Open Exercise Art: imagenes_art y mapa_anatomico incluyen atribución, procedencia y licencia CC BY-SA 4.0. Mantener crédito, modificaciones y licencia de las adaptaciones; no presentar dichas imágenes como propiedad exclusiva de RITMO.
+Imágenes y mapa no sustituyen orientación profesional. No se han creado ilustraciones nuevas ni modificado las existentes.
+
+Comprobación de contenido: 878 filas de revisión; 862 disponibles con revisión pendiente, 3 dibujos específicos estáticos, 13 sin demostración exacta. Los 2032 archivos de la lista PWA son idénticos por SHA-256 a 3.5. Los 878 registros requieren revisión profesional.
+
+Fichas pendientes de ilustración exacta (no sustituir por una variante incorrecta):
+- Curl bayesiano en polea (ritmo-bayesian-cable-curl)
+- Cierre de pinza de mano (ritmo-hand-gripper)
+- Remo alto unilateral en polea (ritmo-single-arm-cable-high-row)
+- Aperturas de pecho en anillas (ritmo-ring-chest-fly)
+- Extensión de tríceps sentado en polea (ritmo-seated-cable-overhead-triceps)
+- Press de pecho tumbado en máquina (ritmo-supine-machine-chest-press)
+- Jalón unilateral arrodillado en polea (ritmo-kneeling-one-arm-lat-pulldown)
+- Extensión de tríceps sobre cabeza con banda (ritmo13-band-overhead-triceps)
+- Cuerdas de batalla: ondas alternas (ritmo13-battle-rope-alternating)
+- Curl femoral tumbado en polea (ritmo13-cable-lying-leg-curl)
+- Curl inverso en polea (ritmo13-cable-reverse-curl)
+- Paseo frontal con pesas rusas (ritmo13-kettlebell-front-rack-carry)
+- Trote suave en el sitio (ritmo13-spot-jogging)

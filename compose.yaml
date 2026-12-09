@@ -1,0 +1,78 @@
+# PRIVATE STAGING ONLY; external security review required before public launch.
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      RITMO_PUBLIC_ORIGIN: "https://${RITMO_DOMAIN:?Configura el dominio}"
+      RITMO_PROXY_SECRET: "${RITMO_PROXY_SECRET:?Configura el secreto}"
+      RITMO_DATA_KEY: "${RITMO_DATA_KEY:?Configura la clave}"
+      RITMO_DB: /data/ritmo.sqlite3
+      RITMO_INVITE_REQUIRED: '1'
+      RITMO_ADMIN_TOKEN: "${RITMO_ADMIN_TOKEN:?Configura el secreto administrativo}"
+      RITMO_SMTP_HOST: "${RITMO_SMTP_HOST:-}"
+      RITMO_SMTP_PORT: "${RITMO_SMTP_PORT:-465}"
+      RITMO_SMTP_FROM: "${RITMO_SMTP_FROM:-}"
+      RITMO_SMTP_USER: "${RITMO_SMTP_USER:-}"
+      RITMO_SMTP_PASSWORD: "${RITMO_SMTP_PASSWORD:-}"
+    volumes:
+      - ritmo_data:/data
+    networks: [private,mail_egress]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+    pids_limit: 64
+    healthcheck:
+      test: [CMD, python, -c, "import os,urllib.request; from urllib.parse import urlsplit; r=urllib.request.Request('http://127.0.0.1:8765/api/health',headers={'Host':urlsplit(os.environ['RITMO_PUBLIC_ORIGIN']).netloc,'X-Ritmo-Proxy':os.environ['RITMO_PROXY_SECRET']}); assert urllib.request.urlopen(r,timeout=4).status==200"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  backup:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    command: [python, copias_programadas32.py, /backups, --hours, '24', --days, '14']
+    environment:
+      RITMO_DB: /data/ritmo.sqlite3
+      RITMO_DATA_KEY: "${RITMO_DATA_KEY:?Configura la clave}"
+    volumes:
+      - ritmo_data:/data:ro
+      - ritmo_backups:/backups
+    network_mode: none
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+    pids_limit: 32
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      RITMO_DOMAIN: "${RITMO_DOMAIN:?Configura el dominio}"
+      RITMO_PROXY_SECRET: "${RITMO_PROXY_SECRET:?Configura el secreto}"
+      BETA_USER: "${BETA_USER:?Configura el usuario de acceso privado}"
+      BETA_HASH: "${BETA_HASH:?Configura el hash de acceso privado}"
+    ports: ['80:80','443:443']
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [private,edge]
+networks:
+  private:
+    internal: true
+  edge: {}
+  mail_egress: {}
+volumes:
+  ritmo_data: {}
+  ritmo_backups: {}
+  caddy_data: {}
+  caddy_config: {}

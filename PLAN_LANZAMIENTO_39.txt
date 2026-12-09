@@ -1,0 +1,28 @@
+RITMO 3.9 — PLAN DE LANZAMIENTO Y CRITERIOS DE DECISIÓN (04/12/2026)
+La nota previa 6,3/10 era subjetiva, no una valoración de clientes. No se asigna una nota superior sin evidencia externa. No existe una estrategia que garantice el éxito. El objetivo es reducir el riesgo, no maximizar la frecuencia de ejercicio.
+
+P0 — NO PUBLICAR SI ALGUNO DE ESTOS CONTROLES NO PASA
+1. Datos: 0 pérdidas de registros confirmados en pruebas reproducibles. Probar corte antes y después de guardar, dos dispositivos, borrado de cuenta, exportación e importación, restauración de respaldo. Registrar incidencias y bloquear publicación si alguna es crítica.
+2. Instalación: iPhone/Safari y Android/Chrome reales; PWA con HTTPS. Cliente nativo local preparado en nativo39, no compilado. Completar conexión autenticada nativa, firma y revisión de tienda si se elige distribución nativa. No abrir CORS indiscriminadamente.
+3. Seguridad: auditoría independiente, revisión de CSP (unsafe-inline heredado), XSS, dependencias, autenticación, concurrencia, cifrado, restauración, retención y revocación. Beta privada con secretos distintos, invitaciones, HTTPS y datos ficticios. El script verificar_beta39.py comprueba configuración pero no DNS/TLS. No exponer Python directamente. No publicar registro abierto.
+4. Legal: identificar responsable adulto/entidad, contacto, finalidad/base jurídica, encargados y transferencias, derechos, plazos, eliminación, tratamiento de datos que puedan revelar salud, protección de menores, términos de compra y devoluciones. Evaluar necesidad de evaluación de impacto. Revisar marca RITMO y permisos de las imágenes/animaciones. Documentación provisional, no asesoramiento jurídico. No asumir licencia exclusiva. No recoger datos personales reales antes de revisión.
+5. Catálogo: 878 fichas requieren validación profesional. 13 ilustraciones específicas pendientes. No usar variantes incorrectas como equivalentes. Validar todas las explicaciones, mapas, nombres y material con especialista. Priorizar ejercicios más consultados en pruebas, sin recomendar cantidades de entrenamiento.
+
+P1 — VALIDAR EXPERIENCIA Y DIFERENCIACIÓN
+- Prueba guiada con 10 adultos invitados, usando datos ficticios y sin tener que hacer ejercicio. Tareas: encontrar ficha, preparar rutina, iniciar/registrar sesión ficticia, editar historial, exportar y recuperar. Meta de producto propuesta: al menos 9 de 10 completan las cinco tareas sin ayuda; todos conservan sus registros. Registrar tiempo hasta entender la interfaz, no tiempo de ejercicio.
+- Después: 50 adultos voluntarios, con autorización de protección de datos antes de recopilar respuestas identificables. Métricas: facilidad de uso, errores, percepción de confianza, utilidad de modo sin cuenta y offline, compatibilidad de importación, voluntad de pagar. Sin clasificaciones físicas, incentivos por carga, reseñas falsas ni presión para continuar usando la app.
+- Objetivo orientativo: mediana de facilidad de uso >=4/5; resolver todos los errores críticos, verificar lectores de pantalla VoiceOver/TalkBack, zoom 200%, contraste, teclado y etiquetas. Umbrales de decisión, no resultados.
+- Diferenciar: interfaz sencilla por defecto, exportación JSON gratuita, modo local, importador y ayudas en español. Priorizar compatibilidad real de CSV de Hevy/Strong; no prometer formatos no soportados.
+
+P2 — MONETIZACIÓN Y PUBLICACIÓN
+- Precios de demostración: 2,99 mensual, 19,99 anual, 59,99 de por vida. Free cinco rutinas nuevas; Plus sin cupo comercial. No cobros ni datos bancarios en beta.
+- Evaluar con compradores adultos; comprobar costes de servidor, soporte, impuestos y comisiones reales. No prometer servicios online perpetuos sin cálculo de sostenibilidad y condiciones explícitas. Revisar pagos de tienda, restauración de compras, cancelación, verificación de recibos en servidor y derecho de desistimiento cuando corresponda. Entitlement Plus actual es solo demo controlada por el cliente; no apta para facturación.
+- No escalar publicidad hasta que el coste de captación, margen y satisfacción reales lo justifiquen. El escenario intermedio anterior era deficitario. Validar con presupuestos reales, sin garantías de beneficios.
+- Google Play: si aplica cuenta personal nueva, prueba cerrada de al menos 12 probadores durante 14 días consecutivos antes de solicitar producción. No equivale a aprobación. Apple: probar en dispositivo, metadatos exactos, acceso para revisión, privacidad y eliminación de cuenta, pagos conforme a normas; un mero contenedor web puede no cumplir funcionalidad mínima. Los responsables de cuentas y contratos deben cumplir edad y requisitos legales; si eres menor, con un adulto responsable, sin eludir condiciones.
+
+FUENTES OFICIALES CONSULTADAS
+https://developer.apple.com/app-store/review/guidelines/
+https://support.google.com/googleplay/android-developer/answer/14151465
+https://support.google.com/googleplay/android-developer/answer/13327111
+https://www.aepd.es/preguntas-frecuentes/2-tus-obligaciones-como-responsable-del-tratamiento/9-analisis-de-riesgos/FAQ-0224-que-es-la-proteccion-de-datos-desde-el-diseno-y-por-defecto
+https://capacitorjs.com/docs/v8/getting-started

@@ -1,0 +1,16 @@
+ID;Prioridad;Plataforma;Tarea;Resultado esperado;Estado;Observaciones
+B01;P0;iPhone Safari;Instalar PWA con HTTPS;Abre desde pantalla de inicio;Pendiente;
+B02;P0;Android Chrome;Instalar PWA con HTTPS;Abre desde icono;Pendiente;
+B03;P0;Ambas;Descarga biblioteca y abre offline;Imágenes disponibles;Pendiente;
+B04;P0;Ambas;Crear y guardar plantilla ficticia;No inicia cronómetro;Pendiente;
+B05;P0;Ambas;Iniciar plantilla y registrar datos ficticios;Registro confirmado y recuperable;Pendiente;
+B06;P0;Ambas;Cortar red durante guardado;Se conserva copia confirmada y avisa si pendiente;Pendiente;
+B07;P0;Ambas;Dos dispositivos editan;No se sobrescribe versión distinta;Pendiente;
+B08;P0;Ambas;Exportar y restaurar JSON;Registros idénticos;Pendiente;
+B09;P0;Ambas;Importar CSV Hevy y Strong de prueba;Sin duplicados ni conversiones incorrectas;Pendiente;
+B10;P0;Ambas;Eliminar cuenta de prueba;Cuenta y registros activos eliminados;Pendiente;
+B11;P1;iPhone VoiceOver;Navegar por campos y ticks;Etiquetas claras y foco visible;Pendiente;
+B12;P1;Android TalkBack;Navegar por campos y ticks;Etiquetas claras y foco visible;Pendiente;
+B13;P1;Ambas;Ampliar texto;Sin recortes ni pérdida de controles;Pendiente;
+B14;P1;Ambas;Enviar feedback ficticio;Aparece en panel administrativo;Pendiente;
+B15;P0;Cliente nativo;Compilar y ejecutar;Abre local sin cuenta ni errores;Pendiente;

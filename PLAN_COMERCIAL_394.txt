@@ -1,0 +1,18 @@
+RITMO 3.9.3 / 3.9.4 — VALIDACIÓN COMERCIAL Y CRITERIOS DE DECISIÓN
+Precios de prueba: Free 0 €, Plus 2,99 €/mes, 19,99 €/año, 59,99 € pago único. Sin cobros reales. Precios no validados con clientes.
+Free conserva cinco plantillas, historial completo, biblioteca, aprendizaje, importación, exportación JSON y accesibilidad. Plus añade informes privados, colores, plantillas sin cupo comercial, inventario y comparación de plantillas con CSV. Los límites son de almacenamiento, no objetivos de actividad. No se paga por conservar datos ni por accesibilidad.
+
+Hipótesis: los usuarios valoran una herramienta sencilla para organizar y consultar sus registros; el traslado de historiales reduce el coste de cambiar de aplicación. La comparación de plantillas es una ventaja funcional incremental, no exclusiva ni evidencia de intención de compra.
+
+Prueba comercial sin pagos: mostrar las tres modalidades a adultos invitados con datos ficticios. Preguntar qué elegirían, por qué, qué echarían de menos y qué les impediría contratar. Diferenciar elección hipotética de compra. Recoger únicamente respuestas voluntarias y agregadas; evitar datos de salud o tarjetas. No medir cargas, actividad, rachas ni presionar para pagar.
+
+Sostenibilidad (hipótesis del estudio previo, no tarifas actuales verificadas): si IVA=21% y comisión=15%, ingreso neto orientativo por venta = precio/1,21*0,85. Mensual 2,10 €; anual 14,04 €; pago único 42,14 €. Con coste recurrente por cuenta de 5 €/año, el pago único cubre unos 8,4 años solo de ese coste; no cubre automáticamente captación, soporte, desarrollo ni futuras prestaciones. Medir costes reales antes de comprometer acceso perpetuo. Si los costes hacen inviable el modelo, revisar condiciones y precios para nuevas compras sin perjudicar compromisos anteriores.
+
+Puertas de lanzamiento:
+P0: conservación de registros, seguridad externa, licencias y revisión profesional, pruebas físicas, alojamiento privado seguro, revisión legal. No abrir al público con ninguna incidencia crítica.
+P1: 10 adultos invitados, pruebas de usabilidad con registros ficticios; objetivo propuesto 9/10 completan tareas sin ayuda y 10/10 conservan registros confirmados. Probar crear, iniciar, editar, recuperar, importar, exportar, buscar historial y comparar plantillas. No exigir ejercicio físico.
+P2: 50 adultos, validar utilidad, claridad y confianza, accesibilidad y disposición a pagar; medir satisfacción y motivos de abandono; mediana de facilidad de uso objetivo >=4/5. No manipular reseñas.
+P3: presupuestos reales para infraestructura, seguridad, soporte y tiendas; comprobar costes unitarios, precio y margen. Responsable adulto para contratos y cobros. No activar compras hasta revisión legal y pruebas de pago.
+P4: decidir lanzamiento por evidencia, no por una valoración interna. Si no se alcanza el umbral, corregir y repetir pruebas, o reevaluar el proyecto. El 6,3/10 histórico no se sustituye por una nueva cifra sin evidencia de usuarios.
+
+Propuestas no activadas: reconocimiento por foto, cuentas profesionales y gestión de clientes, integración con relojes. No anunciarlas como disponibles. No hay beta online, marketing contratado ni pagos realizados.

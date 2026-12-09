@@ -1,0 +1,13 @@
+RITMO 3.5 — BASE TÉCNICA PARA FUTURO CLIENTE NATIVO
+
+Entregable actual: aplicación web progresiva (PWA), no APK, IPA ni binario de tienda.
+- manifest.webmanifest: identidad estable, alcance raíz, lanzamiento /ABRIR_RITMO.html, modo standalone, iconos 192/512 y maskable. Apple touch icon 180.
+- pwa/client.js: instalación, bienvenida, visibilidad, preferencias de avisos y descarga de biblioteca.
+- pwa/mobile.css: safe areas, controles móviles, legibilidad de formularios, navegación y foco.
+- sw.js: caché versionada únicamente de recursos públicos estáticos. API, admin y datos privados fuera de caché. Sin activación forzada mientras hay ventanas antiguas abiertas.
+- pwa/assets.json: inventario de 2032 imágenes, idénticas a 3.2.
+- servidor_ritmo.py / cuenta30.js: API y cliente existentes; se mantienen sesiones HttpOnly, SameSite, controles de origen y revisión de instantáneas. API diseñada para mismo origen, no abrir CORS indiscriminadamente.
+
+Siguiente etapa (no implementada): decidir cliente nativo o contenedor web; separar componentes y almacenamiento de forma modular; diseñar autenticación para clientes nativos con almacenamiento seguro de credenciales; migración y sincronización offline con cola persistente cifrada y resolución de conflictos; APIs versionadas; revisar licencias y política de menores y datos; notificaciones push con consentimiento; pruebas de accesibilidad y rendimiento en iOS/Android; preparar firma y proceso de tiendas. No utilizar cuentas de producción ni distribuir binarios antes de auditoría independiente.
+
+Referencias de implementación: MDN Making PWAs installable, Installing and uninstalling web apps, Using Service Workers. La instalación requiere HTTPS o localhost; el archivo file:// no es instalable. En iOS usar Añadir a pantalla de inicio.

@@ -1,0 +1,18 @@
+RITMO 1.5 — 878 fichas. 16 variantes pendientes de ilustración anatómica específica. Las siete revisadas incluyen referencias externas; no se redistribuyen sus recursos. Las fuentes y sus licencias deben verificarse antes de integrar materiales nuevos.
+
+Curl bayesiano en polea: La ilustración local muestra un curl hacia la polea, no de espaldas a ella.
+Cierre de pinza de mano: La ilustración local muestra discos, no una pinza con muelle.
+Curl de bíceps tumbado en polea: La ilustración local es de pie. Hay un dibujo específico externo y dos fotografías de la variante tumbada.
+Remo alto unilateral en polea: La ilustración local no confirma la altura ni la trayectoria de la polea.
+Aperturas de pecho en anillas: La imagen local muestra un press en suspensión, no aperturas en anillas.
+Extensión de tríceps sentado en polea: La ilustración local muestra la ejecución de pie, no sentada.
+Extensión de tríceps con cuerda: La ilustración local no muestra claramente la cuerda. Hay dos fotografías externas de la variante correcta.
+Press de pecho tumbado en máquina: La fuente muestra un press en máquina sin confirmar la postura tumbada.
+Jalón unilateral arrodillado en polea: La fuente muestra un jalón general, no la variante unilateral arrodillada.
+Extensión de tríceps sobre cabeza con banda: La fuente declara que muestra una variante con mancuerna, no con banda.
+Cuerdas de batalla: ondas alternas: La fuente Open muestra ondas dobles, no alternas. RepDB tiene una ilustración estática relacionada con ondas alternas.
+Curl femoral tumbado en polea: La fuente muestra curl femoral convencional, no con polea.
+Curl inverso en polea: La fuente muestra curl inverso convencional, no con polea.
+Paseo frontal con pesas rusas: La fuente muestra mancuernas, no pesas rusas.
+Monster walk con banda: La fuente describe pasos laterales, no diagonales.
+Trote suave en el sitio: La fuente muestra rodillas altas, no trote suave.

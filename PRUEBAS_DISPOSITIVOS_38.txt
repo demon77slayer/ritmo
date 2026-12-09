@@ -1,0 +1,20 @@
+RITMO 3.8 — PROTOCOLO DE VALIDACIÓN EN DISPOSITIVOS (PENDIENTE)
+Solo datos ficticios y cuentas de prueba de adultos voluntarios. No realizar ejercicio para probar: simular registros desde el sofá. Sin cobros ni datos personales reales. Servidor local para ordenador; HTTPS de beta privada para teléfonos (no publicar el servidor Python directamente).
+
+Anotar dispositivo, sistema operativo, navegador, versión de app, fecha, resultado y evidencia sin datos personales. Repetir en Safari iPhone y Chrome Android, con tamaños de pantalla distintos, zoom 200%, VoiceOver/TalkBack y teclado cuando proceda.
+[ ] Abrir enlace HTTPS, instalar desde navegador, comprobar icono y apertura desde pantalla de inicio.
+[ ] Primera pantalla: buscar ejercicios, consultar las ilustraciones, crear una rutina; el cronómetro no arranca hasta iniciar rutina guardada.
+[ ] Simular un registro de fuerza y uno de cardio, confirmar/desconfirmar, editar historial y restaurar copia JSON.
+[ ] Verificar que Free conserva cinco rutinas nuevas y Plus demo permite más, precios correctos y ausencia de cobros.
+[ ] Importar CSV ficticios de Hevy/Strong; repetir importación; verificar unidades y nombres no reconocidos, filas inválidas y vista previa.
+[ ] Descargar biblioteca, cerrar y abrir sin red; imágenes descargadas visibles; comprobar las fichas sin ilustración exacta.
+[ ] Crear cuenta de prueba, activar copia cifrada, editar un registro sin conexión; esperar confirmación; cerrar y reabrir offline; desbloquear con clave local; comprobar el registro.
+[ ] Probar clave errónea y borrado de la copia en el dispositivo. Verificar no exposición de registros a otra cuenta.
+[ ] Con dos navegadores, editar simultáneamente; comprobar aviso de conflicto y exportación de las dos versiones. No sobrescribir sin confirmar.
+[ ] Verificar zoom, foco visible, orden de navegación, etiquetas de controles, contraste, lector de pantalla y texto grande; comprobar que el selector de series no quede cortado.
+[ ] Probar feedback voluntario: local, envío al administrador, caída de red. No incluir datos personales.
+[ ] Verificar instalación de actualización desde 3.5, caché de imágenes y conservación de almacenamiento en el mismo origen.
+[ ] Probar expiración de cookie y recuperación de cuenta, sin sincronizar con otra cuenta.
+[ ] Comprobar modo invitado, acceso a las copias, eliminación de cuenta y copia de servidor.
+
+Criterios previos a beta ampliada: 0 fallos críticos de pérdida o exposición de datos; instalación y registro comprobados en ambos SO; revisión de accesibilidad y seguridad externa; permisos y licencias verificados. No se considera cumplido hasta ejecutar las pruebas.

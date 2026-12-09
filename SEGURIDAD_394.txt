@@ -1,0 +1,20 @@
+RITMO 3.9.4 — Revisión interna acumulada de seguridad y privacidad
+Fecha: 04/12/2026. No constituye certificación ni autorización de producción.
+
+NUEVOS CONTROLES
+* El lector HTTP rechaza JSON con claves duplicadas (incluso anidadas), constantes no finitas, codificación inválida y cuerpos incompletos. No cambia el formato de los datos válidos.
+* Se validan identificadores de sesión, plantilla y ejercicio presentes en las instantáneas de cuenta antes de persistirlas; se rechazan metacaracteres que podrían llegar a manejadores HTML heredados. Se conservan IDs normales. Esto no sanea automáticamente registros históricos ni elimina todos los riesgos de XSS. No se elimina ninguna copia automáticamente; exportar antes de actualizar.
+* La caché PWA conserva imágenes de 3.9.1 y versiones compatibles anteriores. API, cuenta y administración no entran en la lista de recursos estáticos. El almacenamiento del navegador puede eliminarse por cuota o decisión del usuario; sigue siendo importante exportar una copia.
+* Se exponen por lista explícita únicamente los nuevos JS/CSS y documentos de licencia públicos. El código de servidor, pruebas y configuración privada permanecen fuera de las rutas públicas verificadas.
+* El buscador de historial y comparación de plantillas operan en memoria local. El CSV de comparación solo contiene nombres y materiales e indicadores de presencia; protege celdas que empiezan por caracteres de fórmula. No contiene datos de sesiones, sensaciones ni identificadores de cuentas. Revisar antes de compartir. Preferencias de texto gratuitas, locales.
+* No se añaden SDK, cámara, IA, analítica, permisos, pagos ni endpoints. No cambia la política de autenticación ni la persistencia de cuenta.
+
+RIESGOS ABIERTOS / BLOQUEOS DE PRODUCCIÓN
+1. Auditoría independiente de XSS, autenticación, control de acceso, recuperación, límites de abuso y concurrencia. CSP aún permite scripts inline; requiere migración y pruebas de DOM real. Validación de identificadores parcial, no prueba de ausencia de vulnerabilidades.
+2. Verificar despliegue privado HTTPS, SMTP, secretos separados, permisos del volumen, restauración de respaldo en servidor separado, monitorización de errores sin datos personales. No publicar directamente el servidor Python. No hay hosting contratado ni dominio activo.
+3. Los cambios de cuenta pendientes pueden perderse antes de confirmar el cifrado; exportar copia. Invitado y JSON exportados no están cifrados. No confundir copia local con sincronización ni con respaldo remoto. La recuperación de conflictos no fusiona automáticamente.
+4. Legal: identificar responsable adulto, contacto, base jurídica, retención, proveedores y transferencias, derechos, tratamiento de datos que revelen salud, protección de menores y necesidad de evaluación de impacto. Revisar condiciones de pago único, eliminación, reembolsos y licencias. No usar datos personales reales ni abrir registro público hasta validación.
+5. Revisar dependencias y cadena de suministro, permisos de cliente nativo y tiendas. No se ha compilado ni validado un binario nativo. No se ha hecho pentest, prueba de carga ni auditoría legal.
+6. Accesibilidad: verificar navegación por teclado, ampliación de texto, contraste, lector de pantalla y dispositivos reales. No se afirma conformidad WCAG.
+
+Prueba previa: ejecutar verificar_beta39.py para revisar configuración sin imprimir secretos. Realizar las suites del informe con base temporal. Las pruebas internas son parciales y no sustituyen la revisión externa. Si aparece una incidencia crítica, detener el lanzamiento, preservar copia y corregir antes de continuar.
