@@ -1,0 +1,22 @@
+{
+  "base": "3.9.8",
+  "release": "3.9.11",
+  "previous_files": 2265,
+  "missing": [],
+  "changed_previous_files": [
+    "ABRIR_RITMO.html",
+    "PRUEBAS_30.py",
+    "PRUEBAS_HTTP_391.py",
+    "PRUEBAS_HTTP_398.py",
+    "PRUEBAS_PWA_35.cjs",
+    "nativo39/preparar.py",
+    "privacidad32.html",
+    "pwa/experience398.js",
+    "servidor_ritmo.py",
+    "sw.js"
+  ],
+  "catalog_records": 878,
+  "catalog_identical": true,
+  "image_files": 2032,
+  "images_identical": true
+}

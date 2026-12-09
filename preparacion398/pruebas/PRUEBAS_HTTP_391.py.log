@@ -1,0 +1,8 @@
+test_new_resources391 (__main__.Release391.test_new_resources391) ... ok
+test_private_docs391 (__main__.Release391.test_private_docs391) ... ok
+test_native391 (__main__.Release391.test_native391) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.049s
+
+OK

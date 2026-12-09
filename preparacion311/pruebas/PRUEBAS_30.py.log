@@ -1,0 +1,8 @@
+test_01_health_and_static (__main__.TestAPI.test_01_health_and_static) ... ok
+test_02_account_lifecycle_and_isolation (__main__.TestAPI.test_02_account_lifecycle_and_isolation) ... ok
+test_03_persistence_and_hash (__main__.TestAPI.test_03_persistence_and_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.754s
+
+OK

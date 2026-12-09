@@ -1,0 +1,8 @@
+'use strict';
+// Isolated engineering fixtures; not used by the public HTML, not a production permission system.
+const lab=require('../laboratorio395-core.js');
+function evaluateReferences311(cases,refs){if(!Array.isArray(cases)||cases.length>100||cases.some(c=>typeof c.expected!=='string'))throw Error('Casos de prueba inválidos');let out={cases:cases.length,abstained:0,correct:0,incorrect:0};for(let c of cases){let m=lab.match(c.descriptor,refs);if(m.status==='uncertain')out.abstained++;else if(m.candidates[0]===c.expected)out.correct++;else out.incorrect++;}return out}
+function watchPreview311(packet){let rows=lab.normalizeWatch(packet),seen=new Map();for(let x of packet.sessions){let key=x.source+':'+x.id,signature=Date.parse(x.start)+'|'+Date.parse(x.end);if(seen.has(key)&&seen.get(key)!==signature)throw Error('Conflicto en identificador sintético; no importar');seen.set(key,signature)}return {records:rows,duplicates:packet.sessions.length-rows.length,mode:'synthetic-preview-only'}}
+function widgetFixture311(state){if(state?.synthetic!==true)throw Error('Solo contexto sintético');return {version:1,synthetic:true,actions:['open-routines','open-history','open-library']};}
+function visibility311({synthetic,owner,viewer,approved=false,blocked=false,revoked=false,scope}){if(synthetic!==true||typeof owner!=='string'||typeof viewer!=='string'||!owner.startsWith('lab_')||!viewer.startsWith('lab_')||!['template-title','history','diary','account'].includes(scope))return false;if(owner===viewer)return true;return scope==='template-title'&&approved===true&&blocked===false&&revoked===false;}
+module.exports={evaluateReferences311,watchPreview311,widgetFixture311,visibility311};

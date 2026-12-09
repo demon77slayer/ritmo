@@ -1,0 +1,13 @@
+OK Referencia sintética exacta
+OK Ambigüedad se contabiliza como abstención
+OK No se interpreta similitud como probabilidad
+OK Reloj: duplicado exacto y descarte biométrico
+OK Reloj: conflicto de ID bloquea vista previa
+OK Reloj: no acepta sesión real
+OK Widget: contrato no contiene datos personales
+OK Widget: solo datos ficticios
+OK Comunidad: privado por defecto
+OK Profesional: autorización explícita acotada
+OK Bloqueo y revocación prevalecen
+OK No admite cuentas reales
+TOTAL 12

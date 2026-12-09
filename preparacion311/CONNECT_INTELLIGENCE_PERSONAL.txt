@@ -1,0 +1,21 @@
+RITMO 3.9.9 CONNECT / 3.9.10 INTELLIGENCE / 3.9.11 PERSONAL
+Entrega acumulativa local. No hay publicación, contratación, marketing, pagos ni beta online.
+
+CONNECT
+- Se mantiene el servidor privado anterior, con control de revisión y sincronización de cuentas de prueba. Se prueba el intercambio de metadatos nuevos con dos cookies distintas de una cuenta ficticia. No se afirma interoperabilidad física ni disponibilidad online.
+- Migración manual: centro de copias, CSV Hevy/Strong, importación incremental JSON y exportación. La revisión de CSV añade protección contra resultados asíncronos obsoletos, resumen descargable sin nombres ni notas y aviso de posible duplicación por firma de contenido. Los posibles duplicados NO se eliminan automáticamente: sesiones distintas pueden tener los mismos datos. No hay importador universal. Los importadores anteriores se mantienen.
+- Community / Professional: se conserva laboratorio local separado con invitaciones y revocación; se añaden casos de política ficticia de visibilidad y bloqueo. No es un motor de autorización productivo. No hay red social, seguidores reales, mensajes, acceso a clientes reales ni publicación de historiales. Antes de activar: revisión externa, protección de menores, moderación, denuncia, bloqueo, consentimiento granular, verificación profesional, separación de datos, exportación/borrado y respuesta a incidentes. Sin datos reales en laboratorio.
+- Watch: contrato de laboratorio sintético v1, vista previa que rechaza ID con intervalos incompatibles y descarta datos biométricos. No conecta sensores, SDKs ni relojes. No se pide permiso de fondo ni se exporta salud. Widget: contrato ficticio con tres accesos genéricos, sin datos personales. No es widget nativo ni compilación. No se muestra como disponible.
+
+INTELLIGENCE
+- Scan: conserva comparación local de referencias propias, añade banco de pruebas que distingue aciertos, errores y abstenciones. Los ejemplos son matrices de color sintéticas, no máquinas. No se ha entrenado un modelo, no se usa el catálogo para entrenarlo y no se garantiza reconocimiento. Siguiente paso: dataset propio autorizado, sin personas, prueba independiente por máquina, revisión de licencias, confirmación manual y no recomendar ejercicios automáticamente. Sin cámara ni servicios externos.
+- Fichas relacionadas: coincidencia por grupo de catálogo, tipo y filtro de material; no equivalencia médica/técnica ni recomendación. Las fichas personalizadas sin clasificación no tienen resultados inferidos.
+- Academy 2.0: seis lecciones sobre registro, distribución, descanso anotado y privacidad. No se añaden instrucciones de ejercicio no validadas. Revisión profesional pendiente.
+- Biblioteca: tres contextos de borradores vacíos, respetando límite Free, sin prescribir series o ejercicios. Conserva biblioteca anterior y plantillas guardadas.
+
+PERSONAL
+- Diario privado por fecha (máximo 500 caracteres/1.000 notas); agenda manual con etiqueta de descanso o plantilla (máximo 1.000 fechas), sin frecuencia objetivo. Las plantillas eliminadas no se muestran como eventos válidos. En modo cuenta se sincronizan con la copia de prueba existente, no son públicas. En modo invitado, el almacenamiento local no equivale por sí mismo a cifrado. No introducir datos sensibles reales en esta versión.
+- Comparación descriptiva de dos sesiones, hasta 200 sesiones recientes, recuento de fichas y registros válidos por grupo. No puntúa ni prescribe progresión.
+- Panel de diez tarjetas visibles, ocultables y reordenables, incluida la vista anterior completa; conserva navegación y acceso a funciones. Las tarjetas muestran datos descriptivos privados. No es editor libre de cada elemento de toda la app. Funciones de accesibilidad y color anteriores conservadas.
+- Tarjeta SVG local: solo nombres de ejercicios de una plantilla, sin nombre de rutina, usuario, fecha, series, pesos o notas. Revisar nombres de ejercicios personalizados antes de compartir. No publicación ni envío automático.
+- Demo reducida: seis fichas, datos exclusivamente ficticios, sin servidor ni librerías de imágenes. Diario, agenda, accesos, comparador, fichas relacionadas, borradores vacíos, tarjeta SVG y Academy de uso; preserva clave anterior. Conserva las copias anteriores; no incluye importación CSV de terceros, ni cuentas ni integraciones.

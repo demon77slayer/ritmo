@@ -1,0 +1,3 @@
+Mapa muscular RITMO 2.0. Open Exercise Art / Alex Mollard, CC BY-SA 4.0. Originales: arm-circles.png y scapular-pull.png. Cambios: recorte, eliminación de parte de la barra y superposición de regiones coloreadas. Las adaptaciones gráficas se distribuyen bajo CC BY-SA 4.0. Fuente: https://github.com/AlexMollard/Open-Exercise-Art
+Licencia: https://creativecommons.org/licenses/by-sa/4.0/
+Mapa orientativo, sin validación clínica o técnica.
