@@ -1,0 +1,19 @@
+RITMO 3.9.13 MOBILE — prueba privada de la aplicación completa
+============================================================
+Esta actualización utiliza la misma aplicación, catálogo y herramientas de RITMO 3.9.12. No es la demostración reducida de seis ejercicios. La versión normal conserva sus funciones de cuenta local/servidor, sin que exista un servicio público.
+
+PROBAR EN EL TELÉFONO (sin publicar)
+1. Extrae todo el ZIP en un ordenador Windows con Python 3 instalado. Con ayuda de un adulto responsable, conecta el ordenador y el móvil a la misma Wi-Fi privada de confianza.
+2. Ejecuta PROBAR_MOVIL_WINDOWS.bat. Si aparecen varias direcciones, introduce la IPv4 privada de la conexión Wi-Fi del ordenador (visible con ipconfig).
+3. Abre en Safari (iPhone) o Chrome (Android) la dirección que aparece en la consola. No compartas esa dirección fuera de la red. Mantén la consola abierta mientras pruebas. Si el firewall o la red bloquean el acceso, no desactives las protecciones ni abras puertos del router.
+4. Utiliza datos ficticios. El modo privado es HTTP, no una instalación nativa: no permite cuentas, sincronización, pagos ni avisos PWA. El historial local depende del navegador y del origen. Exporta una copia JSON de prueba antes de cerrar.
+5. Pulsa Ctrl+C en la consola al acabar. El servidor temporal deja de responder.
+
+Para una aplicación independiente instalada en iPhone/Android hacen falta compilación y pruebas nativas o una PWA HTTPS correctamente desplegada. No se ha realizado ninguna de esas acciones. No se autoriza distribuir públicamente los recursos hasta comprobar las licencias y revisar el catálogo. Las 13 ilustraciones exactas pendientes siguen señaladas.
+
+PRUEBAS PROPUESTAS EN EL MÓVIL (solo registros ficticios)
+- Abrir Inicio, Rutinas, Ejercicios, Datos y Perfil.
+- Buscar y filtrar fichas; abrir imágenes y mapas anatómicos; comprobar que no hay desplazamiento horizontal de toda la pantalla.
+- Crear una plantilla, registrar una sesión ficticia, abrir la referencia anterior y comprobar que el historial persiste; editar y exportar una copia.
+- Revisar calendario, estadísticas, informe mensual y navegación con teclado en pantalla.
+- Comprobar texto grande, alto contraste y orientación horizontal. Anotar dispositivo, navegador, ancho y problema observado (sin información personal).

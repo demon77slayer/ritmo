@@ -1,0 +1,22 @@
+RITMO 3.5 — INFORME DE AUDITORÍA
+Base: RITMO 3.2 (ZIP original). Se conserva catálogo, imágenes, servidor, administración, planes de prueba, historial, cronómetro y editor. No hay cobros reales.
+
+IMPLEMENTACIÓN
+- Manifiesto PWA y cuatro iconos PNG originales basados en la marca RITMO; pantalla inicial y guía de instalación.
+- Caché del núcleo con service worker y descarga explícita de 2032 imágenes (45.427.225 bytes); caché bajo demanda. Actualización sin activación forzada. Recursos de cuenta, API y administración no interceptados. Las imágenes aún no descargadas muestran un aviso, no una imagen incorrecta.
+- CSS móvil, safe areas, botones de navegación, foco visible y campos legibles. Se preserva la navegación y paginación anterior.
+- Aviso de descanso opcional, con permiso del usuario y transición del temporizador a finalizado; sin push remoto y sin garantía cuando la app está cerrada.
+- Compresión gzip en HTTP para texto; HTML original 2.128.780 bytes, comprimido 818.128 bytes (medición HTTP, no medición de tiempo de carga). Compatibilidad de cancelación de peticiones con AbortController.
+- Recuperación de invitado en el mismo origen/navegador; cuenta recupera los datos confirmados al reconectar. Guardado al ocultar página es un intento adicional; no garantiza cambios pendientes si se fuerza el cierre. Sin cola offline persistente de cuenta.
+- Documento de preparación nativa; no se han generado aplicaciones nativas.
+
+PRUEBAS REALIZADAS
+24/24 pruebas anteriores JavaScript (PRUEBAS_27.cjs); pruebas de integración cliente 30/31 con DOM/almacenamiento simulados: correctas.
+19/19 casos HTTP previos ejecutados mediante unittest PRUEBAS_30 PRUEBAS_31 PRUEBAS_32 (incluye casos heredados).
+21/21 comprobaciones de service worker simuladas en Node: precarga, actualización, exclusión de API/administración, descarga, consulta offline, recursos ausentes, clic de notificación.
+3/3 nuevos casos HTTP (PRUEBAS_35.py): manifiesto, iconos, cabeceras/compresión, recursos, rutas privadas excluidas; muestras de imágenes servidas correctamente.
+2032 imágenes comprobadas por SHA-256 contra ZIP 3.2: todas idénticas. 13 fichas siguen pendientes de demostración específica, según auditoría 3.2. Validación profesional del catálogo pendiente.
+Sintaxis JavaScript (node --check) y compilación Python: correctas.
+
+LIMITACIONES / NO VERIFICADO
+Playwright + Chromium real intentado con servidor local y viewport 390x844. La navegación a 127.0.0.1 fue bloqueada (net::ERR_BLOCKED_BY_ADMINISTRATOR). No se pudo comprobar interfaz, instalación real, caché real en navegador, notificaciones del sistema, Safari/iPhone ni Android físicos. Las pruebas simuladas no equivalen a esas comprobaciones. No se ha desplegado Docker, Caddy ni HTTPS público, no hay SMTP real ni auditoría de seguridad independiente. El navegador puede eliminar la caché o los datos locales por cuota/políticas. Antes de publicar: revisión de seguridad, legal, licencias y pruebas reales, respaldo externo, validación de catálogo y privacidad. No utilizar datos personales reales durante la beta.

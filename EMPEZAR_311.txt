@@ -1,0 +1,7 @@
+RITMO 3.9.11 PERSONAL — Incluye CONNECT (3.9.9) e INTELLIGENCE (3.9.10)
+1. Extrae el ZIP completo en una carpeta nueva. Conserva una copia de la versión anterior y exporta tus datos desde Perfil antes de actualizar.
+2. Para una prueba local de invitado, abre ABRIR_RITMO.html en un navegador compatible. Para las cuentas de prueba y PWA, usa ABRIR_WINDOWS.bat en Windows o las instrucciones previas para iniciar el servidor local con Python. No publiques el servidor ni uses datos reales sensibles.
+3. Inicio permite organizar diez tarjetas, incluidas las secciones anteriores. Perfil reúne las nuevas herramientas. En la ficha de catálogo, pulsa Fichas relacionadas. El calendario de sesiones anterior y la agenda manual se complementan.
+4. La demo para móvil se entrega por separado. Solo contiene seis fichas ficticias y código estático; no contiene servidores, cuentas, ilustraciones pendientes de autorización ni cobros. No entrenar ni introducir datos reales para probar. No está publicada.
+5. El laboratorio original de 3.9.5 se conserva; los contratos adicionales y pruebas de 3.9.11 están en preparacion311. No son servicios operativos de Scan, Community, Professional, Watch o widgets nativos. No hay sincronización pública, solamente servidor de prueba y transferencia manual de copias.
+6. Consulta AUDITORIA_311.txt, preparacion311/CONNECT_INTELLIGENCE_PERSONAL.txt y preparacion311/pruebas. Sigue pendiente validación física, profesional, comercial, de seguridad y de licencias. No hay beta online, marketing contratado ni pagos efectuados.

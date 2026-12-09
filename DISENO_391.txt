@@ -1,0 +1,19 @@
+RITMO 3.9.1 — DISEÑO DE FUNCIONES DIFERENCIALES (04/12/2026)
+IMPLEMENTADO
+- Inicio > Modo aprendizaje: siete apartados de consulta. Ficha > Entender esta ficha: material, número de pasos existentes y glosario contextual (detección textual). No prescribe cargas, series ni frecuencia. Las instrucciones e ilustraciones originales siguen pendientes de revisión profesional.
+- Inicio > Buscar material: coincidencias por texto/etiqueta, alias y filtro de grupo (hasta 40 resultados). No identifica una máquina concreta ni garantiza equivalencia. Confirmar con personal del centro. No inicia una sesión.
+- Entrenar > Buscar y organizar: filtra las plantillas guardadas por nombre, ejercicio y grupo de material. Edición y compartir usan las funciones existentes. Dentro del borrador: orden alfabético o por material, previa confirmación. No crea una rutina automática ni cambia la sesión activa. Los límites de Free y Plus no se modifican. Se conserva el borrador y se puede descartar.
+- Perfil > Aspecto y accesibilidad: alto contraste, espaciado, reducción de animaciones; preferencias de dispositivo. Plus añade color de acento e inventario JSON de plantillas (nombres y material, sin cargas ni sesiones). Free conserva texto grande y todas las opciones de accesibilidad. No hay cobros.
+- Marca: conserva el icono de tres barras, ajusta el espaciado de la marca y el acento verde de la interfaz; página de presentación actualizada. No implica registro de marca.
+
+DISEÑO FUTURO: RECONOCIMIENTO POR FOTO (NO IMPLEMENTADO)
+1. Caso de uso: localizar una etiqueta o familia de equipo, no diagnosticar postura ni recomendar ejercicio. Comenzar por búsqueda textual gratuita, ya disponible.
+2. Prototipo futuro: clasificación de familia mediante un conjunto de imágenes de equipos con licencia y validación por expertos. Preferir inferencia en dispositivo. El usuario elige una fotografía de equipo sin personas ni información del lugar. Evitar metadatos de ubicación, imágenes de terceros y acceso permanente a cámara. Si se propone un servicio remoto, consentimiento específico, contrato con proveedor, minimización y retención limitada; nunca usar fotos para entrenamiento del modelo sin permiso independiente.
+3. Mostrar candidatos y opción «No lo sé». No declarar compatibilidad a partir de una foto. Confirmación manual de modelo/etiqueta por usuario y personal. Medir precisión por familia, rechazos, falsos positivos y casos de equipos desconocidos; no publicar si hay resultados peligrosamente confusos. No prometer tasa de precisión sin datos reales.
+4. Permiso de cámara actualmente bloqueado por el servidor. No hay modelo, carga de fotos, procesamiento ni llamada a API en 3.9.1. El diseño no requiere recabar datos personales para la beta.
+
+DISEÑO FUTURO: RITMO PARA PROFESIONALES (NO IMPLEMENTADO)
+1. Alcance actual: compartir archivos de plantillas sin historial, mediante el organizador. Exportación manual; revisar nombres personalizados. No hay acceso a cuentas de otras personas.
+2. Alcance futuro: rol profesional separado, consentimiento explícito del cliente adulto, permisos granulares con caducidad y revocación, vista limitada a plantillas autorizadas; no acceso por defecto a historial, sensaciones ni datos de salud. No incluir menores en las pruebas comerciales iniciales.
+3. Servidor: entidades de permisos por cuenta, estados pendiente/aceptado/revocado, autenticación en cada operación, registro de accesos con minimización, pruebas de aislamiento y revocación. Ningún permiso controlado únicamente por el cliente. No implementar mensajería ni pagos profesionales hasta validar privacidad y necesidad.
+4. Evaluar el producto profesional como línea separada: entrevistas a técnicos adultos, necesidades de administración y soporte, coste por centro. No se anuncia como funcionalidad activa.

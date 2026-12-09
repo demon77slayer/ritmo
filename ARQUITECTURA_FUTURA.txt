@@ -1,0 +1,9 @@
+Nota 2.7: los límites Free/Plus y la selección del plan son locales y de prueba. En producción, el servidor debe validar los derechos, las compras y los límites de escritura. No hay cobros ni licencias reales.
+
+RITMO — preparación para una futura infraestructura (diseño, no implementación de servidor)
+
+Datos actuales: almacenamiento local ritmo_v1; copia RITMO-backup v1. Catálogo estático 878 IDs, rutinas y sesiones referencian esos IDs. Notas e informes privados por defecto. Los vídeos locales se gestionan por IndexedDB aparte.
+
+Propuesta futura: separar catálogo público de registros privados; IDs de usuario generados por el servidor; autorización por propietario para rutinas, sesiones, notas e informes. Nunca confiar en la bandera local plus para validar una compra. El cliente actual solo simula un plan. La validación de recibos debe residir en el servidor. Cifrado en tránsito y en almacenamiento, backups, eliminación de cuenta, exportación y consentimientos. Comunidad moderada, sin publicar automáticamente registros personales ni sensaciones. Revisión especial de protección de menores y de datos relacionados con salud antes de probar con usuarios. Definir los servicios cubiertos por el pago único y sus costes recurrentes antes de venderlo.
+
+No se incluyen API activa, credenciales, alojamiento ni servicio de autenticación. La única alternativa de arranque es un servidor estático local (loopback), sin acceso remoto previsto. Se requiere una revisión de seguridad independiente antes de publicar.

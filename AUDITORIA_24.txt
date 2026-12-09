@@ -1,0 +1,11 @@
+RITMO 2.4 — Auditoría de actualización
+Base: RITMO 2.3. Sin cambios en catálogo ni recursos gráficos.
+Pruebas automatizadas JavaScript (Node, DOM y almacenamiento simulados): 21/21.
+- Catálogo 878; sumatorio solo de registros confirmados; peso corporal excluido; tramos de cardio por separado.
+- Reloj, tiempo final fijo y manejo de fechas/horas inválidas.
+- Casilla colocada dentro de la fila de campos (validación del HTML generado).
+- Cambio inmediato de totales al marcar, desmarcar o editar; resumen de series confirmadas.
+- Equivalencia aproximada de masa (agua, toneladas), sin objetivos ni puntuación.
+- 16 sensaciones únicas; persistencia a través del importador de copias; señales de alerta mantienen prioridad.
+- Sintaxis JavaScript: node --check correcto.
+Limitaciones: no se ha completado una prueba real de navegador en el entorno (Chromium no respondió en la prueba inicial); diseño móvil comprobado por estructura y CSS, no mediante captura. 13 fichas sin demostración específica; técnica y mapas pendientes de revisión profesional. Los tiempos transcurridos incluyen descansos y tiempo con la sesión abierta. El sumatorio usa la carga anotada, no estima carga corporal ni diferencias entre máquinas. Las sensaciones son privadas y se guardan por día.

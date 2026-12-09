@@ -1,0 +1,37 @@
+RITMO 2.7 — AUDITORÍA
+Base: ZIP RITMO 2.6. Catálogo: 878 fichas. Recursos gráficos comparados con la versión anterior: 2039 archivos idénticos byte a byte; ninguna modificación. Las 13 fichas sin demostración exacta siguen pendientes.
+
+CAMBIOS
+Editor persistente separado de la sesión. Inicio de sesión solo desde rutina guardada. Cronómetro desde el inicio, incluidos descansos y tiempo con la ventana cerrada. Los borradores no tienen cronómetro. Sesiones libres antiguas recuperables sin iniciar reloj nuevo. Free: cinco rutinas nuevas como máximo simultáneamente; Plus de prueba sin cupo de rutinas. Capacidad técnica de 300 registros por plantilla, también para nuevas rutinas importadas, duplicadas y modificaciones durante la sesión. Cada ejercicio requiere como mínimo un registro; no hay otro límite de ejercicios. Las rutinas anteriores por encima de los límites se conservan y no se amplían mientras excedan la capacidad. Las restauraciones completas mantienen registros existentes.
+Precios de prueba: 2,99 €/mes, 19,99 €/año, 59,99 € pago único. Sin cobros reales. No se han implementado cuentas, derechos de compra ni servidor. El límite es local y no es una medida de seguridad comercial.
+
+PRUEBAS
+Sintaxis JavaScript: node --check superado. Las pruebas siguientes ejecutan el script real en Node con DOM y almacenamiento simulados. PRUEBAS_27.cjs permite repetirlas con Node. No son pruebas visuales ni de navegación real.
+OK — Catálogo y render inicial
+OK — No inicia sesión sin rutina guardada
+OK — Añadir desde catálogo crea borrador no cronometrado
+OK — Borrador recuperable tras recargar
+OK — Guardar rutina no inicia tiempo
+OK — Inicio explícito y contador
+OK — Confirmación de serie y recuperación exacta
+OK — Finalizar conserva historial y rutina
+OK — Cuatro duplicados hasta cinco en Free
+OK — Sexta rutina, duplicar e importar bloqueados
+OK — Editar rutina existente con Free lleno
+OK — Plus demo y precios
+OK — Bajada a Free conserva seis rutinas e historial
+OK — Límite técnico: frontera 299/300/301 en borrador
+OK — Ejercicios sin límite aparte del presupuesto de registros
+OK — Importación compartida aplica frontera técnica
+OK — Importación Plus bajo límite
+OK — Sesión activa respeta límite de capacidad
+OK — Restauración copia conserva borrador, plan e historial
+OK — Restauración sesión con cronómetro y confirmaciones
+OK — Migración sesión libre antigua no activa reloj
+OK — Error de almacenamiento revierte cambios
+OK — Conserva rutinas antiguas por encima de capacidad
+OK — No se puede duplicar al finalizar si Free lleno; guardar sesión sí
+TOTAL: 24
+
+LIMITACIONES
+Chromium headless no terminó de abrir el archivo dentro del tiempo de prueba; no se ha verificado la apertura visual, el móvil, ni el comportamiento de IndexedDB en navegador. Se conserva el lanzador local opcional de 2.6. No se han validado profesionalmente las imágenes ni las instrucciones. El historial y los borradores dependen de la disponibilidad de almacenamiento local; exportar antes de actualizar. Las copias completas sustituyen datos, no mezclan, y excluyen vídeos personalizados. La recuperación de sesión conserva el inicio y los registros guardados, no el temporizador independiente de descanso. Los límites de capacidad son técnicos, no recomendaciones de entrenamiento.

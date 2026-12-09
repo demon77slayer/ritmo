@@ -1,0 +1,22 @@
+RITMO 3.0 — INFORME DE VALIDACIÓN
+Base: RITMO 2.7. Cambios: servidor_ritmo.py, cuenta30.js, lanzador, documentación, estado de cuenta en cabecera, integración de script externo. Conserva catálogo, imágenes y lógica de entrenamiento anteriores.
+
+IMPLEMENTADO EN BETA LOCAL:
+- Registro, inicio y cierre de sesión por alias. Contraseñas con scrypt y sal aleatoria; tokens de sesión y recuperación almacenados como hash. Cookies HttpOnly, SameSite=Strict, vencimiento de 7 días; no Secure porque se usa HTTP loopback de desarrollo.
+- Base SQLite con relación por propietario y borrado en cascada. Control de Host/Origin para escrituras, limitación básica de intentos en memoria, rutas estáticas permitidas, límite de tamaño JSON y revisión de estructura. El servidor guarda una instantánea privada por cuenta, con revisionado optimista. El cliente valida según el importador anterior.
+- Guardado automático con estado de confirmación, carga manual y protección frente a revisión obsoleta. No hay mezcla automática. Los datos pendientes se mantienen en memoria y se avisa al cerrar; si se cierra a la fuerza antes de confirmar pueden perderse. Exportar antes de cerrar con errores.
+- Cuenta independiente del invitado. Eliminación mediante contraseña, recuperación con código de un solo uso, sin correo. Planes de prueba 2,99/19,99/59,99 euros; no hay pagos, ni derechos comerciales verificados por servidor.
+
+PRUEBAS REALIZADAS:
+- 24/24 pruebas anteriores de JavaScript (PRUEBAS_27.cjs).
+- 3 casos de integración HTTP real (PRUEBAS_30.py), con múltiples aserciones: rutas y host, registro, autenticación, cookies, aislamiento, guardado persistente, revisión obsoleta, rechazo de origen ajeno y clave peligrosa, recuperación, invalidación de sesiones, eliminación, hashes y persistencia SQLite.
+- 1 flujo de integración de cliente con DOM y API simulados (PRUEBAS_CLIENTE_30.cjs): invitado, cuenta, guardado, conflicto, separación de datos.
+- Sintaxis JS y Python comprobada.
+- Intento Playwright/Chromium sobre servidor local: net::ERR_BLOCKED_BY_ADMINISTRATOR. No se ha verificado interfaz, recursos renderizados ni apertura completa en navegador real.
+
+PENDIENTES PARA PRODUCCIÓN:
+- Alojamiento público, dominio, HTTPS, cookies Secure, cifrado en reposo, gestión de secretos, backups automatizados, monitoreo, recuperación por correo, validación de datos y de límites/planes en servidor, autorización exhaustiva, revisión XSS y CSP (la app heredada usa handlers inline), protección frente a abuso, auditoría independiente, política de privacidad y protección de menores. No publicar esta beta directamente.
+- Sincronización entre dispositivos físicos, pruebas con usuarios y en iOS/Android, modo offline para cuentas (el invitado funciona localmente). Los medios personales no se sincronizan; la comunidad es todavía una simulación.
+- 13 demostraciones específicas y validación profesional de instrucciones/mapas siguen pendientes. No se cambia el catálogo ni se inventan imágenes.
+
+- 2039 archivos de recursos gráficos comparados por SHA-256: idénticos a 2.7.

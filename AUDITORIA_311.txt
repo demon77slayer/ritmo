@@ -1,0 +1,29 @@
+RITMO 3.9.11 — Auditoría interna acumulativa
+Base real: RITMO 3.9.8. Incluye las propuestas CONNECT 3.9.9, INTELLIGENCE 3.9.10 y PERSONAL 3.9.11 en un único paquete, no tres lanzamientos independientes.
+
+ESTADO DE LAS 15 PETICIONES
+1. Foto: laboratorio de similitud anterior conservado, banco de casos de abstención/acierto/error añadido. Solo matrices sintéticas y referencias propias; no detector entrenado ni precisión real.
+2. Fichas alternativas: operativas por grupo/tipo/material; sin afirmar equivalencia ni adecuación clínica.
+3. Diario: operativo, privado por fecha; notas editables y borrables, guardado transaccional, 500 caracteres/1.000 fechas; no publicar ni usar datos sensibles reales.
+4. Calendario organizativo: operativo, agenda manual de etiquetas de descanso o plantilla, borrado de etiquetas; sin metas, recomendaciones ni notificaciones automáticas.
+5. Comparador: operativo, hasta 200 sesiones recientes, selección y recuento válido descriptivo, grupos y fichas.
+6. Academy 2.0: seis lecciones nuevas de uso del registro y privacidad; instrucciones técnicas anteriores conservadas, revisión profesional pendiente.
+7. Widgets móviles: contrato sintético de accesos genéricos; no widget nativo, no instalación ni SDK.
+8. Relojes: normalizador experimental separado, rechaza conflictos de ID con intervalos distintos; sin conexión real, permisos ni biometría.
+9. Community: política ficticia de visibilidad, bloqueo y revocación en pruebas aisladas; sin comunidad pública ni mensajería.
+10. Professional: laboratorio anterior conservado; casos ficticios de permisos acotados, sin acceso a datos de clientes reales.
+11. Biblioteca de plantillas: tres contextos de borrador vacío, sin ejercicios ni cargas prescritos automáticamente; anteriores conservados.
+12. Compartir visualmente: descarga SVG local con nombres de fichas solamente, sin título de rutina ni datos de sesión/cuenta/fecha/peso/notas; revisar nombres personalizados.
+13. Migración: centro de copias y accesos CSV Hevy/Strong, JSON incremental, informe de revisión descargable, aviso de posibles coincidencias y protección de lecturas asíncronas. No se eliminan automáticamente coincidencias de contenido. No admite formatos arbitrarios; importación previa conservada.
+14. Inicio: diez tarjetas reordenables y ocultables, con vista anterior recuperable; datos descriptivos y accesos. Conserva colores y accesibilidad anteriores. No es un editor libre de todos los elementos de la app.
+15. Sincronización: servidor privado de prueba anterior con revisión; prueba de dos cookies de misma cuenta y rechazo de escritura obsoleta. Validación de metadatos nueva. No hay sincronización pública ni prueba con dispositivos físicos. Transferencia manual por copia en otra instalación.
+
+PRUEBAS REALIZADAS
+26 comprobaciones nuevas JavaScript (incluye DOM simulado, guardado/rollback, catálogo, importación asíncrona); 4 casos HTTP/nativo nuevos; 12 casos de contratos experimentales separados. 22 suites heredadas ejecutadas en procesos independientes, todas con salida 0. PWA: 32 comprobaciones, incluida reutilización de una imagen de 3.9.8. Demo: 62 comprobaciones (42 heredadas + 20 nuevas), todas con salida 0. Los logs se incluyen en preparacion311/pruebas. Durante las pruebas se corrigió el aislamiento de configuración de servidor entre casos y un escape de salto de línea en el test asíncrono. No son pruebas en dispositivos reales ni certificación de ausencia de fallos.
+
+INTEGRIDAD
+Se conservan los 2.265 archivos anteriores, sin rutas eliminadas; 878 fichas JSON y 2.032 imágenes idénticas. Ver preparacion311/integridad.json. Se actualizan el HTML, servidor, service worker, preparador nativo local, módulo de experiencia, privacidad y expectativas de versión en las pruebas; se añaden módulo nuevo, docs, pruebas y demo. No se modifica la licencia de recursos ni se resuelven las 13 ilustraciones pendientes.
+
+DEMO Y LIMITACIONES
+Demo reducida: seis fichas ficticias, misma clave de almacenamiento, sin cuentas, pagos, servidor, recursos gráficos de terceros o integraciones. Incluye panel, diario, agenda, comparador, fichas relacionadas, borradores vacíos, tarjeta SVG y Academy de uso, además de funcionalidades anteriores. No incluye importadores CSV de terceros ni sincronización online. Usar solo datos ficticios. El ZIP completo no debe subirse como demo pública.
+Chromium bloquea la navegación local con ERR_BLOCKED_BY_ADMINISTRATOR; no se ha verificado visualmente el funcionamiento de la versión final en navegador ni teléfonos físicos. No se compilaron APK/IPA, widgets o aplicaciones de reloj. Pendientes: auditoría externa, validación profesional, licencias, ilustraciones, dispositivos, infraestructura y participación real. No se anuncia ningún experimento como disponible. No se ha publicado ni contratado servicio, no hay beta online, marketing ni pagos. No se atribuye una puntuación comercial nueva.

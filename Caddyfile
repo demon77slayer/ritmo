@@ -1,0 +1,15 @@
+{$RITMO_DOMAIN} {
+    basic_auth {
+        {$BETA_USER} {$BETA_HASH}
+    }
+    request_body {
+        max_size 8MB
+    }
+    reverse_proxy app:8765 {
+        header_up X-Ritmo-Proxy {$RITMO_PROXY_SECRET}
+        header_up -Authorization
+        transport http {
+            response_header_timeout 30s
+        }
+    }
+}

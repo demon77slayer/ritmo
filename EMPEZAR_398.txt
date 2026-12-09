@@ -1,0 +1,6 @@
+RITMO 3.9.8 EXPERIENCE — candidato interno, no publicación comercial
+1. Extraer todo el ZIP. No abrir el HTML dentro del ZIP.
+2. Para explorar como invitado, abrir ABRIR_RITMO.html en un navegador de escritorio. Para el servidor local de pruebas, seguir ABRIR_WINDOWS.bat / ABRIR_EN_NAVEGADOR.py y los requisitos previos. Solo usar datos ficticios. No publicar el servidor o el ZIP completo.
+3. Antes de actualizar una instalación anterior, exportar una copia JSON desde Perfil. Abrir la nueva versión manteniendo el origen del navegador si procede; si cambia la ubicación/origen, restaurar la copia con confirmación. Las cuentas y la sincronización son de prueba, no un servicio público.
+4. Demo móvil reducida: preparacion398/demo_publicable/index.html. Compartir únicamente el ZIP independiente de demo o alojar su index.html de forma autorizada con ayuda de un adulto responsable si se requiere cuenta. No incluye las ilustraciones de terceros, el servidor ni las funciones experimentales. No introducir datos reales ni realizar ejercicio para probar. No hay pagos ni formularios conectados.
+5. Consultar AUDITORIA_398.txt y preparacion398/COMUNIDAD_PRIVACIDAD_398.txt. La validación en teléfonos físicos, seguridad externa, licencias y revisión profesional siguen pendientes.

@@ -1,0 +1,14 @@
+RITMO 3.0 — BETA TÉCNICA LOCAL
+================================
+1. Si usas una versión anterior, exporta una copia JSON desde Perfil antes de actualizar.
+2. Extrae el ZIP completo. No saques ABRIR_RITMO.html ni cuenta30.js de la carpeta RITMO.
+3. Para probar cuentas en Windows, abre ABRIR_WINDOWS.bat. Necesitas Python 3.10 o posterior instalado. En macOS/Linux: abre una terminal en la carpeta y ejecuta python3 servidor_ritmo.py.
+4. Si el navegador no se abre automáticamente, escribe http://127.0.0.1:8765/ABRIR_RITMO.html en Chrome o Edge. Deja abierta la ventana del servidor. Si el puerto está ocupado, cierra la instancia anterior.
+5. En Perfil, pulsa Crear cuenta. Usa un alias y una contraseña exclusiva de prueba de 12 caracteres o más. Guarda de manera privada el código de recuperación; solo se muestra una vez. No hay correo, tarjetas ni pagos.
+6. Importa tu copia anterior desde Perfil > Importar copia. No se transfieren automáticamente los datos del invitado. Si tu cuenta está vacía, puedes copiar los datos del invitado de este mismo navegador mediante su botón específico. La restauración sustituye, no mezcla, los datos.
+7. Espera al aviso «Guardado en servidor local» antes de cerrar. Los cambios se envían automáticamente con un breve retardo. Si hay un conflicto, exporta una copia de la versión que estás editando antes de cargar la versión del servidor. No hay combinación automática.
+8. Prueba abrir otra ventana privada del navegador, iniciar sesión con la misma cuenta y comprobar los datos. Pulsa «Cargar datos del servidor» para actualizar los datos de una ventana que ya estaba abierta. Los cambios no se propagan instantáneamente a pestañas abiertas.
+9. Para usar sin cuenta, abre ABRIR_RITMO.html directamente o usa el modo invitado. Los datos del invitado se guardan en localStorage, separados del modo conectado. Los vídeos personalizados siguen siendo locales al navegador y pueden estar disponibles para otros usuarios de ese navegador. No se sincronizan.
+10. La base SQLite persiste en ~/.ritmo30/ritmo.sqlite3 (en Windows, %USERPROFILE%\.ritmo30\ritmo.sqlite3). No está dentro del ZIP. No incluye datos reales. Para copias de toda la base, cierra el servidor y conserva una copia del archivo en un lugar privado; para copias personales usa la exportación JSON.
+
+IMPORTANTE: Es una beta local, no alojamiento en Internet. El servidor escucha exclusivamente 127.0.0.1. No cambies la dirección de escucha ni lo publiques tal cual. No uses datos sensibles ni contraseñas de otros servicios. La base no está cifrada en reposo; HTTPS, recuperación por correo, gestión de derechos comerciales, backups automatizados y auditoría de seguridad independiente quedan pendientes. No se han completado pruebas visuales en navegador en el entorno de desarrollo.

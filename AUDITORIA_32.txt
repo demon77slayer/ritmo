@@ -1,0 +1,21 @@
+RITMO 3.2 — AUDITORÍA DE ENTREGA
+Base: RITMO_31_completo.zip. Beta técnica local/privada. No publicada, no se ha contratado hosting ni correo.
+
+Implementación:
+- Invitaciones criptográficas de un uso, caducidad de 7 días, obligatorias en modo HTTPS; registro local opcionalmente restringido. No se eliminan cuentas anteriores. Admin con secreto separado, panel no expone historiales, claves, correos ni identificadores internos de cuentas; muestra últimos 200 alias y reportes. Revocación de sesiones, no bloqueo permanente. Sin roles múltiples ni auditoría administrativa completa.
+- Reportes voluntarios autenticados, campos limitados, máximo diario, almacenamiento cifrado si existe clave, estados pendiente/revisado/resuelto. Se conserva exportación local. El panel renderiza texto sin HTML del usuario. Eliminación de cuenta elimina reportes asociados de la base activa.
+- Correo opcional con SMTP_SSL y verificación previa. Dirección cifrada; códigos aleatorios de un uso, 15 min, hash almacenado. Reset revoca sesiones y códigos pendientes. Fallo de entrega durante configuración revierte operación. No se ha probado SMTP real; respuesta de solicitud genérica, no es garantía de entrega. Quedan pendientes protecciones exhaustivas contra abuso y filtraciones temporales, gestión avanzada de correo y revisión profesional.
+- Copias programadas: 24h, rotación 14 días, servicio separado y volumen local, comprueba integridad y descifrado. No es copia fuera del servidor. La clave debe respaldarse de forma independiente. No garantiza borrado inmediato de copias anteriores.
+- Aviso de privacidad de beta, no política legal final. Configuración de Docker/Caddy con acceso privado y variables de SMTP opcionales. No hay DNS, certificados, dominio, proveedor, pagos ni comunidad pública. Las limitaciones Free/Plus anteriores permanecen en modo de prueba.
+
+Pruebas:
+- PRUEBAS_27.cjs: 24/24 anteriores.
+- PRUEBAS_CLIENTE_31.cjs: flujo de cliente invitado/cuenta/sincronización/conflictos simulado, OK.
+- PRUEBAS_30.py: 3/3 integración HTTP local.
+- PRUEBAS_31.py: 4/4 integración HTTP con proxy simulado e invitaciones (se adaptó fixture al nuevo requisito).
+- PRUEBAS_32.py: 4 nuevos casos HTTP (invitaciones/admin; reportes/revocación; correo verificado y códigos de un uso; fallo SMTP y rotación), todos OK. El archivo además ejecuta los casos heredados y totaliza 12/12. Transporte SMTP simulado, sin envíos externos.
+- Compilación Python, sintaxis JS y parseo YAML correctos. Chromium no terminó de cargar en 12 segundos en prueba local, sin DOM utilizable. No hay prueba visual ni móvil completada. Docker/Caddy no instalados; no se ha construido la imagen ni verificado HTTPS real.
+
+Pendiente: auditoría independiente, revisión completa de XSS/CSP y validación de datos, protección contra abuso, rotación de claves, TLS/DNS, copias externas, privacidad y licencias, pruebas con datos ficticios en dispositivos reales, 13 ilustraciones exactas y revisión profesional del catálogo. No utilizar datos sensibles ni publicar el servidor directamente. Precio simulado: 2,99 mensual, 19,99 anual, 59,99 de por vida.
+
+2032 archivos gráficos comparados por SHA-256: idénticos a RITMO 3.1.

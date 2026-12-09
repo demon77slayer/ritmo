@@ -1,0 +1,7 @@
+RITMO 3.9.12 BETA — candidato interno, no publicado
+1. Extraer todo el ZIP, no abrir directamente dentro del comprimido.
+2. Abrir ABRIR_RITMO.html para modo local. Alternativamente ABRIR_WINDOWS.bat con Python para pruebas de servidor privado. Conservar copia previa; no usar datos personales reales mientras falten auditorías.
+3. Entrar en Ejercicios: elegir orden, escribir búsqueda, seleccionar músculo y material. El orden inicial es editorial y orientativo, no estadísticas de otros usuarios. Los cinco modos no recomiendan cargas ni ejercicios.
+4. La opción de favoritos primero conserva todas las fichas; el botón de estrella permite filtrar únicamente favoritos. Mis más utilizados cuenta sesiones guardadas con registro válido (no kilos ni número de repeticiones), sin transmitir consultas.
+5. Demo reducida separada en preparacion312/demo_publicable/index.html. Solo seis fichas ficticias y sin recursos de terceros; no subir el ZIP completo a un alojamiento. No existe enlace público de beta.
+6. Ver AUDITORIA_312.txt, preparacion312/REVISION_CATALOGO.txt y preparacion312/pruebas. No hay publicación, pagos, contratos ni integraciones activas nuevas.

@@ -1,0 +1,37 @@
+AUDITORÍA RITMO 2.1 — alcance técnico del prototipo
+Base: RITMO 2.0, se conserva su catálogo y medios.
+
+Comprobaciones estáticas:
+- 878 IDs únicos; no se detectaron nombres idénticos (comparación sin distinguir mayúsculas). No descarta duplicados semánticos.
+- 878 fichas con pasos de ejecución no vacíos; no equivale a validación técnica.
+- 1231 referencias RepDB, 827 referencias a fotogramas Open (incluye reutilizaciones), 3 dibujos Art: rutas locales presentes.
+- Generación de mapas para 878 fichas.
+- Sintaxis JS: node --check correcto.
+- Licencia y atribución originales de RepDB añadidas al paquete; licencias Open y Art conservadas.
+
+Correcciones: aviso de error de almacenamiento, restauración del registro si falla guardado final, registros incompletos no se guardan silenciosamente, validación de fecha, confirmación al quitar un ejercicio con datos, conservar datos en sustituciones, rutinas nuevas sin resultados anteriores, historial por tiempo, eliminación de enlaces externos de búsqueda de demostraciones en herramientas de ficha.
+
+Pruebas automatizadas JavaScript (Node VM, DOM y almacenamiento simulados; registros ficticios):
+PASS 878 unique catalog IDs
+PASS five screens
+PASS all maps render
+PASS search cinta
+PASS start and swap button
+PASS alternatives filtered
+PASS swap blank
+PASS swap preserves started data
+PASS timer start/pause/add/reset
+PASS cardio and session map
+PASS finish mixed session
+PASS stats totals
+PASS backup round trip
+PASS malicious ID rejected
+PASS invalid partial set blocked
+PASS persisted history
+PASS backup restore
+PASS profile import accessible
+alerts [
+  'Hay registros incompletos o inválidos. Revisa las series o elimínalas antes de guardar.'
+]
+
+LIMITACIONES: navegación real en Chromium bloqueada por el entorno (ERR_BLOCKED_BY_ADMINISTRATOR en file:// y localhost). No se verificaron visualmente el diseño móvil ni todos los controles, el selector real de archivos, las descargas del navegador, IndexedDB, o Safari/iOS. Se probaron las funciones lógicas y el HTML generado, no una prueba integral de interfaz. No se verificó la técnica de los ejercicios. No es una auditoría de seguridad profesional ni certificación de licencias. No hay servidor, autenticación, pagos ni comunidad real. Próximo paso: prueba manual en navegador/móvil y corrección de hallazgos antes de beta.

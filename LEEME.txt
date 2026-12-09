@@ -1,0 +1,37 @@
+RITMO 3.9.4 — Lee EMPEZAR_AQUI.txt y AUDITORIA_394.txt. Las instrucciones inferiores son históricas.
+
+RITMO 2.7 — lee EMPEZAR_AQUI.txt y AUDITORIA_27.txt. Las instrucciones siguientes son históricas.
+
+RITMO 2.6 — lee EMPEZAR_AQUI.txt y AUDITORIA_26.txt antes de usarlo.
+Los datos de las versiones anteriores se conservan mediante exportación/importación JSON. La documentación inferior es histórica.
+
+RITMO 2.4 — lee primero EMPEZAR_AQUI.txt y AUDITORIA_24.txt.
+
+RITMO 2.3 — lee primero EMPEZAR_AQUI.txt y AUDITORIA_23.txt.
+
+Documentación anterior y créditos conservados:
+RITMO 2.2 — EXPERIENCIA SIMPLIFICADA
+
+Extrae todo el ZIP y abre ABRIR_RITMO.html. Si las imágenes no aparecen, utiliza la edición autónoma RITMO_22_ABRIR.html (descarga separada, contiene todas las imágenes).
+
+Antes de actualizar: Perfil > Exportar copia JSON en la versión anterior; importa la copia en la nueva. Las rutas de archivo pueden tener almacenamientos locales diferentes.
+
+Modo sencillo por defecto: fotos de inicio y final, explicación, peso en kg, repeticiones, duración en segundos para ejercicios estáticos y minutos para cardio. Modo avanzado: mapa anatómico, variantes, filtros y opciones técnicas.
+
+Editar sesión guardada: Inicio > Historial > Editar, o desde el resumen tras finalizar. Cambios en un borrador separado hasta pulsar Guardar cambios.
+
+865 fichas con imágenes de ejecución, 13 pendientes de imagen específica. 3 de las 865 usan dibujos de línea sin color en la ejecución. Todas requieren validación técnica.
+
+RITMO 2.1 — Prototipo local de diario de entrenamiento
+
+Extrae el ZIP completo en una carpeta y abre ABRIR_RITMO.html con Chrome o Edge. No abras el HTML directamente desde el ZIP. No requiere conexión para el catálogo ni los registros.
+
+ANTES DE ACTUALIZAR: abre la versión anterior en el navegador habitual, entra en Perfil y exporta el JSON. En RITMO 2.1, Perfil > Importar copia, elige el archivo y confirma después de revisar el resumen. La importación sustituye los datos locales; no los mezcla. Guarda siempre el archivo original. Los vídeos personalizados de IndexedDB no se incluyen en la copia. El navegador puede aislar los datos por ruta o dispositivo.
+
+Novedades: temporizador manual de descanso (pausa, reanudación, +30 s, reinicio, aviso visual); alternativas por familia/músculos y material (no equivalencia clínica ni técnica); mapa de músculos de la sesión a partir de registros completos; estadísticas privadas de 7/30/90 días; exportación/restauración JSON validada; controles móviles adaptados. Al abrir una rutina guardada se mantienen los ejercicios y estructura y se vacían los resultados anteriores. El temporizador no persiste al recargar la página.
+
+Se mantienen 878 fichas, filtros, ilustraciones originales, mapa anatómico 2.0 y registro de cardio. La comunidad y Plus siguen siendo demostraciones locales sin pagos ni cuentas reales. No hay sincronización. 16 fichas siguen pendientes de demostración anatómica exacta; 3 tienen dibujos de línea sin color en la ejecución. El mapa corporal es independiente y orientativo. Instrucciones e imágenes requieren revisión profesional.
+
+Créditos: RepDB (https://repdb.co), Open Exercise Illustrations (CC0 1.0), Open Exercise Art / Alex Mollard (CC BY-SA 4.0). Las licencias y atribuciones están incluidas. El CSV de revisión es de trabajo interno; no se debe redistribuir como dataset. Antes de publicar, revisar licencias y cumplimiento, privacidad y seguridad.
+
+Consulta AUDITORIA_21.txt para el alcance real de las pruebas.

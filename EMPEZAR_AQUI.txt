@@ -1,0 +1,36 @@
+RITMO 3.9.4 — ACTUALIZACIÓN ACUMULADA (3.9.2, 3.9.3 y 3.9.4)
+Lee AUDITORIA_394.txt, SEGURIDAD_394.txt y PLAN_COMERCIAL_394.txt.
+- Inicio > Consultar historial: búsqueda por fecha, nombre o ejercicio y edición de sesiones guardadas.
+- Perfil > Acceso rápido y ayuda: texto grande/normal y acceso a privacidad y créditos.
+- Perfil > Comparar plantillas: herramienta Plus de prueba; comparación de contenido y CSV sin historial.
+- Actualización PWA: conserva imágenes de cachés de 3.9.1 y anteriores compatibles.
+- Sin cobros reales. No se ha desplegado ni validado en dispositivos físicos. Usa datos ficticios.
+
+RITMO 3.9.4 — NUEVO: Inicio > Modo aprendizaje / Buscar material; Entrenar > Organizador; Perfil > Aspecto y accesibilidad. Plus sigue siendo de prueba. Consulta AUDITORIA_391.txt y DISENO_391.txt.
+
+RITMO 3.9 — CANDIDATA A BETA PRIVADA / PWA
+
+1. Exporta una copia desde Perfil en la versión anterior. No borres la instalación antigua.
+2. Extrae TODO el ZIP. En Windows abre ABRIR_WINDOWS.bat con Python 3.10+; en macOS/Linux ejecuta python3 servidor_ritmo.py en esta carpeta. Si el navegador no se abre, entra en http://127.0.0.1:8765/ABRIR_RITMO.html.
+3. Puedes probar sin cuenta y con datos ficticios. El modo archivo (ABRIR_RITMO.html) sigue disponible para uso invitado, pero NO instala la PWA.
+4. En Chrome o Edge usa el menú de instalación de la aplicación o Perfil > Instalar RITMO. Para instalar en iPhone/Android es necesario un servidor HTTPS accesible desde el dispositivo. Todavía no hay una dirección online pública.
+5. En Perfil pulsa Descargar biblioteca sin conexión y confirma la descarga de unos 45 MB. Espera al mensaje de descarga completa. La caché puede ser eliminada por el navegador. Si faltan imágenes, vuelve a descargar con conexión.
+6. Si usas invitado, las rutinas y sesiones se guardan localmente y se recuperan en el mismo origen y navegador. Si usas una cuenta, comprueba el mensaje Guardado en servidor; tras abrir de nuevo con conexión, se recuperan los datos confirmados. Puedes activar una copia local cifrada voluntaria; los cambios pendientes se conservan cuando se confirma el cifrado. Sin esa opción, exporta una copia antes de cerrar si hay errores. No se mezclan automáticamente datos de invitado y cuenta.
+7. Los avisos de descanso se activan desde Perfil si el navegador permite notificaciones. Son opcionales, no se garantizan con la aplicación cerrada o suspendida. No hay Web Push remoto.
+8. Para actualizar la PWA, exporta copia y cierra todas las ventanas de RITMO cuando hayas terminado. El nuevo servicio sin conexión se activa cuando el anterior deja de usarse. La base local de cuentas de 3.2 se conserva en su ubicación habitual.
+9. Consulta DESPLIEGUE_BETA_32.txt para el servidor privado, correo y administración. No exponer directamente el servidor Python a internet. No se han contratado hosting ni dominio, ni se ha probado HTTPS real.
+10. No hay pagos reales. Usa datos ficticios y no introduzcas datos sensibles. Sigue pendiente la validación externa y la prueba en dispositivos físicos.
+
+NOVEDADES 3.8
+- Desde Perfil: Importar CSV de Hevy/Strong, copia cifrada voluntaria, informe Plus, feedback y texto grande.
+- presentacion38.html: página de presentación incluida; no está publicada online.
+- Para cuenta offline, activa copia cifrada en dispositivo privado con clave propia, espera confirmación antes de cerrar y desbloquea desde Perfil. No es inicio de sesión remoto; para sincronizar es obligatoria autenticación. Exporta JSON en caso de conflicto, cuota o fallo.
+- Prueba siempre con datos ficticios. El modo invitado sigue funcionando localmente.
+- Lee AUDITORIA_38.txt, REVISION_LICENCIAS_38.txt y PRUEBAS_DISPOSITIVOS_38.txt antes de probar la beta.
+
+NOVEDADES 3.9
+- Perfil: comprobación de guardado y respaldo JSON, soporte, créditos, guía beta.
+- Reintentos idénticos no duplican ni sobrescriben revisiones.
+- DESPLIEGUE_39.txt, PLAN_LANZAMIENTO_39.txt, PRUEBAS_BETA_39.csv, FICHA_TIENDAS_39.txt.
+- nativo39: base para empaquetar versión local; no binarios, sin cuenta en cliente nativo.
+- No se ha publicado. Pruebas reales y auditoría externa imprescindibles.

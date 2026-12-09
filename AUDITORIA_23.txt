@@ -1,0 +1,25 @@
+RITMO 2.3 — auditoría de entrega
+Base: ZIP RITMO 2.2. Se conservan 878 fichas, sus recursos, licencias y funciones locales.
+
+Verificación de JavaScript: sintaxis correcta con Node.js; 19 pruebas funcionales superadas en un entorno DOM/almacenamiento simulado.
+- Inicio y renderizado de pantalla inicial.
+- 878 identificadores únicos.
+- Referencias de ejecución: 1.533 posiciones en 865 fichas; rutas existentes.
+- Creación de rutina y vínculo de la sesión a su rutina.
+- Validación de casilla de serie sin datos.
+- Confirmación de peso y repeticiones.
+- Desmarcado al editar datos confirmados.
+- Guardado exclusivo de registros confirmados y mantener rutina original.
+- Referencia anterior y copia manual sin confirmación automática.
+- Actualización del plan de la rutina.
+- Duplicación y conservación de la original.
+- Edición de historial y restauración de metadata de rutina.
+- Ficha básica con imágenes y explicación.
+- Historial individual refleja correcciones.
+- Modo sencillo por defecto.
+- Copia de sesión activa conserva campos sin confirmar.
+- Reordenar sesión no cambia la rutina original antes de finalizar.
+- Confirmación de tramo cardio.
+- Modo avanzado y filtros.
+
+Limitaciones: Chromium devuelve ERR_BLOCKED_BY_ADMINISTRATOR al abrir el archivo local en el entorno de pruebas. No se ha verificado la apertura efectiva en el navegador del usuario, ni una prueba táctil real. Se evita el HTML autónomo de 60 MB de 2.2 y se usa una carpeta autocontenida. 13 fichas carecen de imagen exacta; no se sustituyen con una demostración equivocada. Los dibujos y las clasificaciones musculares requieren validación técnica. No hay servidor ni cuentas reales. 

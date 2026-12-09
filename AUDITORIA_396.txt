@@ -1,0 +1,19 @@
+RITMO 3.9.6 — Auditoría interna de cambios y preparación de participación
+05/12/2026. Base: paquete RITMO 3.9.5.
+
+ALCANCE
+Dos revisiones locales: (1) una demo reducida compartible con pruebas guiadas y datos ficticios; validación del JSON en el servidor; (2) conservación de caché al actualizar la PWA y prevención de sobrescrituras obsoletas en la demo. Se mantienen los tres precios de prueba, las cinco rutinas Free, las funciones anteriores y los laboratorios experimentales fuera de la experiencia comercial.
+
+CAMBIOS Y VERIFICACIONES
+- Demo separada, sin servidor, cuentas, cobros, catálogo completo ni imágenes de terceros. Permite crear y editar plantillas, iniciar simulaciones, confirmar datos ficticios, reanudar, finalizar, corregir historial, buscar, exportar/importar una copia de demo, cambiar tamaño/contraste y descargar una opinión anónima voluntaria. El formulario no transmite información. Sin instrucciones de ejercicio. El almacenamiento depende del navegador; no se garantiza que sobreviva al borrado de datos o modo privado. No se garantiza la reapertura sin conexión.
+- Guardado de demo con validación y conservación de último estado válido ante errores; detección de escritura obsoleta por otra pestaña. Este control local no equivale a sincronización transaccional entre dispositivos; no es una base para datos reales.
+- Servidor: comprobaciones adicionales de tipos, anidación, números finitos y campos JSON peligrosos. Dos nuevas pruebas HTTP. Revisión 3.9.6 del cliente/servidor y actualización de las pruebas que comprueban la versión.
+- PWA: migración de imágenes descargadas desde la caché 3.9.5; exclusión del laboratorio de la caché normal. Probada con simulación de service worker, no en dispositivos físicos.
+- Comparación con el ZIP de 3.9.5: 2.152 archivos originales idénticos, nueve modificados, ninguno eliminado (sin contar los nuevos archivos). Las 878 fichas y las 2.032 ilustraciones siguen intactas. No se valida su exactitud técnica ni derechos por esta comparación. Continúan pendientes las 13 demostraciones específicas.
+- Las 19 suites del paquete completo finalizadas correctamente (18 heredadas, una nueva de HTTP). En la demo: 18 pruebas de lógica y seis pruebas de interfaz simulada. Son 21 suites en conjunto; no equivalen a 21 pruebas físicas ni a una certificación. Los registros de ejecución están en preparacion396/resultados_pruebas. La comprobación de navegador completo terminó en net::ERR_BLOCKED_BY_ADMINISTRATOR al abrir localhost. No se ha comprobado el funcionamiento en Safari/iPhone/Android ni mediante URL pública. La seguridad y accesibilidad externas siguen pendientes.
+
+PARTICIPACIÓN Y ESTUDIO
+Se repite el modelo con los mismos 200 perfiles ficticios del estudio anterior. No hay respuestas de clientes. Se conservan las preferencias de plan y se plantean escenarios de interés en la demo de 97, 102 y 106 perfiles, frente a los 93 de base. Consultar ESTUDIO_396.txt y SIMULACION_200_396.csv. Valoración subjetiva orientativa 6,9/10, frente a 6,8/10. No se ha alcanzado ni demostrado un 9/10. Las pruebas reales son imprescindibles para evaluar aceptación y fiabilidad.
+
+PENDIENTES Y LÍMITES
+Alojamiento y enlace público no creados. Pruebas reales de móviles, auditoría de seguridad y privacidad externa, licencias, validación profesional, aceptación comercial, compilación nativa, pagos oficiales y publicación siguen pendientes. Reconocimiento por foto, cuentas profesionales y gestión de clientes, e integración de relojes permanecen experimentales, no anunciados como disponibles. No se ha contratado marketing ni alojamiento, ni realizado pagos. No se ha realizado ninguna campaña ni beta online. No exponer el servidor ni usar datos reales. Para iniciar pruebas voluntarias de usabilidad, distribuir solamente la demo reducida y utilizar datos inventados; no se requiere entrenamiento físico.

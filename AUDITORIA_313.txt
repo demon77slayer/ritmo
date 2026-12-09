@@ -1,0 +1,10 @@
+RITMO 3.9.13 MOBILE — Auditoría interna
+Base: RITMO 3.9.12, 2372 archivos previos conservados. 878 fichas, 2.032 imágenes con SHA-256 idéntico. Motor JS inline idéntico byte por byte como texto; se añade CSS final compartido, sin modificar datos ni cálculos.
+
+Diseño: navegación inferior de cinco columnas, área segura de iOS, botones táctiles, catálogo con miniaturas, tabla compacta de registros, formularios a 16 px, diálogos tipo panel inferior en móvil, gráficos y mapas contenidos, márgenes y ajustes para pantallas estrechas y horizontal. Conserva preferencias de contraste y reducción de movimiento. No se ha verificado visualmente el CSS en dispositivos reales.
+
+Acceso privado: PROBAR_MOVIL.py genera el cliente invitado completo en directorio temporal, con servidor estático limitado a IP privada, ruta aleatoria y lista cerrada de archivos. No expone base de datos, cuentas, API, administración ni laboratorio. HTTP local: no es cifrado, no usar datos personales, no exponer a internet. No es APK/IPA ni instalación PWA. La versión normal conserva el servidor y PWA anteriores; la caché 3.9.13 reutiliza imágenes de 3.9.12.
+
+Pruebas: 25 suites heredadas y 1 suite nueva (5 pruebas, incluyendo todas las imágenes por hash, 48 solicitudes de imagen de muestra, acceso a recursos, bloqueo de rutas privadas, validación IP y servicio normal del CSS). Las 26 suites registraron resultado correcto. La prueba real de Chromium (file://) falló con ERR_BLOCKED_BY_ADMINISTRATOR; no se ha eludido el bloqueo. No se ha probado Safari, Android, instalación, rendimiento real o teclado en un dispositivo físico.
+
+No se han publicado servicios, contratado publicidad ni realizado pagos. Comunidad, Scan, Professional, relojes y widgets siguen experimentales. Licencias y revisión profesional pendientes, 13 ilustraciones exactas pendientes. No distribuir públicamente el catálogo ni los recursos hasta validarlos.

@@ -1,0 +1,28 @@
+RITMO 3.9.5 — paquete de pruebas local · 04/12/2026
+Base: RITMO_394_completo.zip. No es lanzamiento ni beta online. No se contrató marketing, hosting, dominio ni se realizaron pagos. No se han creado cuentas de tiendas. Se mantienen los precios demo 2,99/19,99/59,99 euros y las funcionalidades anteriores. Los tres experimentos no se anuncian en la interfaz principal ni la presentación comercial.
+
+CAMBIOS Y PRUEBAS
+- Laboratorio local independiente: comparador de referencias de material mediante descriptores de color y estructura, sin modelo entrenado ni identificación confirmada. Referencias y consulta procesadas en memoria; no se usan imágenes del catálogo como entrada. Sin cámara ni subida. Las pruebas utilizan píxeles sintéticos; no validan fotos de máquinas reales.
+- Rol profesional ficticio, vínculos de cliente por invitación dirigida y consentimiento, revocación y etiquetas de plantilla; autenticación y DB separada. No accede a historiales de terceros. Solo se habilita expresamente en laboratorio local, no en despliegue público. Sin acreditación profesional ni uso con clientes reales.
+- Contrato de relojes ficticio; validación y deduplicación, minimización de campos. Sin SDK, sensores, HealthKit/Health Connect conectados ni persistencia en historial. Documentación técnica para futura conexión.
+- Estados de pago en simulador aislado (sin proveedor, sin endpoints reales), sin efecto sobre Plus. No equivale a integrar pagos. Documentación para futuras pruebas oficiales.
+- Migración caché de 3.9.4 conserva recursos gráficos; no cachea laboratorio. Corrige reconocimiento de gzip con calidad decimal positiva. Se conserva modo sin cuenta y servidor de la versión previa.
+- 15 suites heredadas ejecutadas: PRUEBAS_27.cjs (24), PRUEBAS_38.cjs (19), PRUEBAS_391.cjs (26), PRUEBAS_394.cjs (16), PRUEBAS_PWA_35.cjs (28 con 4 nuevas aserciones), PRUEBAS_CLIENTE_30.cjs, PRUEBAS_CLIENTE_31.cjs, PRUEBAS_30.py, PRUEBAS_31.py, PRUEBAS_32.py, PRUEBAS_35.py, PRUEBAS_HTTP_38.py, PRUEBAS_39.py, PRUEBAS_HTTP_391.py, PRUEBAS_HTTP_394.py: todas pasaron. Algunas suites se solapan.
+- Nuevas suites: PRUEBAS_LAB_395.cjs (12/12 aserciones), PRUEBAS_HTTP_395.py (3/3 casos HTTP con múltiples aserciones), preparacion395/PRUEBAS_PAGOS.py (6/6 casos). Además de 4 nuevas aserciones en prueba PWA simulada. 18 suites en total ejecutadas correctamente; no equivalen a pruebas end-to-end en dispositivo.
+- 878 fichas JSON idénticas a 3.9.4. Las 2032 imágenes de pwa/assets.json se abrieron con Pillow y tienen SHA-256 idéntico. Archivos previos conservados. No se ha añadido ilustración exacta nueva. Sigue pendiente revisión de todo el catálogo y licencias.
+- Base nativa preparada en directorio temporal, excluye servidor y laboratorio; no se compiló ni firmó binario. No hay SDK de iOS/Android disponible para validar relojes.
+- Chromium: Page.goto net::ERR_BLOCKED_BY_ADMINISTRATOR al servidor local; no se verificó DOM real, instalación, apertura, lector de pantalla ni dispositivo físico. No se intentó eludir el bloqueo.
+- Preflight del alojamiento ejecutado: dominio, secretos, cifrado/respaldo, acceso privado y correo no configurados. No se activó ningún servicio. No se ha hecho auditoría externa, prueba física, consulta comercial con clientes, revisión legal o prueba de compra.
+
+ESTADO DE LOS NUEVE BLOQUEOS
+1. iPhone/Android: protocolo de pruebas actualizado; pendiente ejecución real.
+2. Hosting/dominio: configuración existente y preflight ejecutado; pendiente contratación y despliegue autorizado.
+3. Seguridad: pruebas internas adicionales y documentación; pendiente auditoría independiente.
+4. 13 ilustraciones: revisados candidatos locales por nombres, sin coincidencias exactas confirmadas; orden de revisión preparado; las 13 siguen pendientes.
+5. Revisión profesional de 878 fichas: plantilla preparada; no se declara ninguna validación profesional nueva.
+6. Validación comercial: protocolo existente actualizado; no hay resultados reales.
+7. Compilación: assets nativos preparados; no APK, IPA ni integración física de relojes.
+8. Pagos: simulación local de estados aprobada; no integración real ni cobros.
+9. Tiendas: documentación preparada; no publicación ni envío.
+
+Consultar EMPEZAR_395.txt, SEGURIDAD_395.txt y preparacion395/VALIDACION_PENDIENTE.txt. No utilizar datos personales reales ni anunciar los experimentos. No lanzar 4.0 hasta resolver bloqueos con evidencia externa. No se actualiza valoración comercial con datos inventados.

@@ -1,0 +1,22 @@
+RITMO 3.9.1 — AUDITORÍA INTERNA Y REGRESIÓN (04/12/2026)
+Base: ZIP completo 3.9. Se conservaron todos los archivos del paquete anterior, con modificaciones puntuales de integración y versionado. Comparación de JSON del catálogo: 878/878 fichas idénticas. SHA-256 de los 2032 archivos de pwa/assets.json: todos idénticos. No se modificaron imágenes ni instrucciones de ejecución originales. No se eliminaron funciones del registro anterior. Conservación en navegador físico no validada.
+
+IMPLEMENTADO
+- 7 lecciones gratuitas de consulta y glosario contextual en fichas; no se ha reescrito ni certificado la técnica de los 878 ejercicios. 13 ilustraciones exactas pendientes.
+- Organizador de plantillas por texto/material y ordenación del borrador confirmada, no toca sesión activa. Comparte con el mecanismo anterior, conserva límites y cronómetro. No genera planes de ejercicio automáticos.
+- Buscador de material por nombre/etiqueta, alias y filtro de grupo (máximo 40 candidatos). No reconoce fotos ni identifica modelos de máquinas con certeza.
+- Preferencias locales de contraste, espaciado y movimiento para todos; color de acento Plus e inventario JSON de plantillas en Plus demo. Los precios siguen 2,99/19,99/59,99 euros, sin cobros.
+- Identidad visual (marca, acento, página de presentación) ajustada, icono anterior conservado.
+- Índice normalizado en memoria para consultas repetidas del modo sencillo, conserva filtros y resultados; el modo avanzado usa el motor existente. Reutilización de caché gráfica de 3.9, 3.8 y 3.5. No se recomprimen imágenes ni se mide carga en móvil. Primer acceso también requiere construir índice.
+- Diseño documentado de reconocimiento por foto y roles profesionales; no hay cámara, modelo IA, cuentas de clientes o pagos. Compartir plantillas funciona con exportación previa; no acceder a datos de clientes.
+- SEGURIDAD_391.txt: revisión interna de riesgos y pendientes; aviso de privacidad actualizado. PLAN_COMERCIAL_391.txt: criterios P0/P1/P2 y validación de valor comercial. DISENO_391.txt: alcance de funciones reales y futuras.
+
+PRUEBAS REALIZADAS (datos sintéticos)
+- PRUEBAS_391.cjs: 26/26 aserciones nuevas (VM Node con interfaz/almacenamiento simulados). Incluye coincidencia de búsqueda antes/después, rechazo de valores inválidos, error de cuota, contraste Free, color Plus, preservación de plantilla, no inicio de cronómetro, inventario sin historial, avisos de funciones futuras. Los tests no ejecutan el DOM real.
+- PRUEBAS_HTTP_391.py: 3/3 casos nuevos de integración (rutas públicas, denegación de recursos privados, empaquetado nativo local). Se corrigió configuración de BD temporal del test que inicialmente devolvía 500 al consultar API sin inicializar tablas; en servidor inicializado devuelve 401. No se modifica la lógica de autenticación.
+- Regresión JS: 24/24 (rutinas), 19/19 (importación/cifrado), 23/23 (caché offline simulada), dos scripts cliente correctos. Regresión HTTP y empaquetado: suites 3+4+12+3+3+7, todas pasaron (algunos casos heredados repetidos). Se actualizó expectativa de versión y tamaño del núcleo PWA. No se hicieron pruebas de carga, penetración ni auditoría legal.
+- Microprueba en VM Node: 100 búsquedas repetidas con índice caliente, 188,9 ms anterior y 8,3 ms nueva. Solo cálculo de filtrado, una ejecución, no garantía de rendimiento de navegador ni teléfono. Verificar en equipos reales.
+- Sintaxis de JS nuevo verificada. Integridad del catálogo/recursos comparada con ZIP 3.9. Pruebas de navegador intentadas: ERR_BLOCKED_BY_ADMINISTRATOR en Chromium al navegar a localhost. No se verificaron render, instalación PWA, VoiceOver/TalkBack, zoom 200%, ni cliente iOS/Android compilado.
+
+PENDIENTES BLOQUEANTES
+- Beta con usuarios adultos y datos ficticios; resolver apertura y validar conservación de registros. 13 demostraciones pendientes y revisión profesional de 878 fichas; licencias y marca. Auditoría independiente y revisión legal. Hosting/HTTPS/SMTP real, almacenamiento remoto de copias, pruebas físicas, pagos de tienda, permisos y seguridad de producción. No se contrató nada ni se publicaron servicios. No hay promesas de éxito ni valoración nueva sin evidencia.

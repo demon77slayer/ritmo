@@ -1,0 +1,47 @@
+RITMO 2.6 — AUDITORÍA DEL PROTOTIPO LOCAL
+
+Base: RITMO 2.5. Las funcionalidades anteriores permanecen en el mismo HTML y las carpetas de imágenes se conservan.
+
+Precios de prueba: 2,99 €/mes; 19,99 €/año; 59,99 € pago único. Sin pagos, facturación, cuentas ni derechos de compra reales. La oferta vitalicia deberá delimitarse antes del lanzamiento.
+
+Revisión: guía opcional de 4 pasos; notas privadas por ejercicio; gráfica de los últimos 30 registros por ejercicio; informes de errores exportables; importación y exportación de rutinas JSON sin cargas ni historial; carga diferida de miniaturas y eliminación de renderizado avanzado innecesario en modo sencillo; arranque local alternativo mediante Python 3; límite total de registros en importación de rutinas.
+
+Resultados:
+- Sintaxis JavaScript: correcta (node --check).
+- 22 pruebas funcionales en Node con DOM y almacenamiento simulados, no navegador real.
+- Catálogo: 878 IDs únicos; 865 fichas con imágenes de ejecución; 13 sin demostración específica.
+- 16 fichas pendientes de demostración anatómica completa, incluidas 3 con dibujos estáticos específicos.
+- Las instrucciones y mapas son orientativos, requieren revisión profesional.
+- Archivos gráficos verificados con Pillow: 2032; dañados: 0. Rutas gráficas literales: 2030; ausentes: 0.
+- Fichas con pasos: 878/878.
+- Chromium/Playwright: net::ERR_BLOCKED_BY_ADMINISTRATOR al abrir el archivo local. No se ha certificado apertura real, experiencia móvil ni todos los controles.
+- Se mantiene almacenamiento local; las rutas file:// y http://127.0.0.1:8765 son orígenes diferentes. Exportar antes de actualizar y restaurar después.
+- Las rutinas se comparten por JSON, no por enlace público. Si contienen ejercicios personalizados, el receptor debe tener esos IDs disponibles.
+- Las gráficas son descriptivas, no objetivos de carga.
+- No se ha medido el rendimiento en dispositivos reales.
+- Pendiente: 13 imágenes específicas, revisión profesional del catálogo, licencias comerciales, servidor, autenticación, seguridad, sincronización, moderación, pagos y pruebas de usuario.
+
+Pruebas individuales:
+PASS catalog 878
+PASS unique ids
+PASS render home
+PASS pricing
+PASS plan demo
+PASS return free
+PASS tutorial
+PASS tutorial done
+PASS routine roundtrip
+PASS invalid routine rejected
+PASS routine file private
+PASS routine share UI
+PASS report store
+PASS note save
+PASS notes html escape
+PASS chart values
+PASS chart UI
+PASS backup retains notes reports
+PASS images count
+PASS all maps
+PASS live totals
+PASS sensations 16
+22 passed

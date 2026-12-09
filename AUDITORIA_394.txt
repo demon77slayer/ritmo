@@ -1,0 +1,27 @@
+RITMO 3.9.4 — AUDITORÍA ACUMULADA (04/12/2026)
+Base: RITMO_391_completo.zip. Entrega única que integra 3.9.2, 3.9.3 y 3.9.4. No se distribuyen ZIP intermedios. Se mantienen las funcionalidades anteriores; la conservación se ha comprobado por comparación y pruebas automatizadas, no por uso físico completo.
+
+3.9.2 — EXPERIENCIA DE USUARIO
+* Acceso directo al historial desde inicio sencillo y perfil. Busca por nombre, fecha o ejercicio, filtra por periodo, muestra hasta 100 resultados y abre editor existente. No altera registros hasta guardar mediante editor previo.
+* Accesos explícitos a texto grande/normal, privacidad y créditos. Mejora de enfoque al cambiar de sección, controles con texto y adaptación de tablas y navegación a pantallas estrechas y alto contraste. Preferencias gratuitas y locales. No se certifica accesibilidad.
+
+3.9.3 — PLUS Y VALIDACIÓN COMERCIAL
+* Comparación de contenido de dos plantillas guardadas, por ejercicio/material, y exportación CSV protegida frente a fórmulas. No contiene historial, carga ni sensaciones; no propone más actividad. Herramienta local de Plus demo. El resto del historial y respaldo JSON siguen gratis.
+* Se mantienen 5 rutinas Free, sin cupo comercial Plus y capacidad técnica existente; precios 2,99/19,99/59,99 euros, sin cobros reales. Se actualiza la comparativa y página de presentación.
+* PLAN_COMERCIAL_394.txt: prueba de intención de compra, economía de pago único, criterios de validación y decisión. No se ha realizado encuesta ni aumentado artificialmente una nota.
+
+3.9.4 — ESTABILIDAD Y SEGURIDAD
+* Conservación de caché gráfica de 3.9.1 al actualizar a 3.9.4, además de las versiones anteriores compatibles. No se cachean API ni administración. Se incluyen nuevos JS/CSS en PWA y base nativa local.
+* Validación del JSON HTTP (claves repetidas, constantes no finitas, cuerpo incompleto), y de identificadores presentes en instantáneas de cuenta. Reducción puntual de superficie de entrada; no es una solución completa para XSS. No se migra ni borra historial antiguo.
+* SEGURIDAD_394.txt, REVISION_LICENCIAS_394.txt: revisión interna y enlaces públicos a avisos de licencia; documentación de riesgos y bloqueos. No se ha hecho auditoría externa, legal ni prueba de carga. No se han contratado servicios ni activado cobros.
+
+PRUEBAS REALIZADAS (datos sintéticos)
+- PRUEBAS_394.cjs: 16/16 aserciones nuevas, Node VM con interfaz y almacenamiento simulados. Búsqueda y orden del historial, texto grande, fallo de cuota, comparación Free/Plus, exportación sin historial y protección CSV, ausencia de cronómetro y conservación de plantillas al bajar de plan.
+- PRUEBAS_HTTP_394.py: 4/4 casos nuevos de integración real HTTP y validación de entradas, recursos públicos y privados, preparación nativa local. Incluye varias aserciones por caso.
+- PRUEBAS_PWA_35.cjs: 24/24 (23 heredadas y 1 nueva de conservación de imagen de 3.9.1 sin red). CacheStorage y service worker simulados.
+- 13 suites heredadas ejecutadas: PRUEBAS_27.cjs (24), PRUEBAS_38.cjs (19), PRUEBAS_391.cjs (26), PRUEBAS_PWA_35.cjs (23 antes de nueva aserción), PRUEBAS_CLIENTE_30.cjs, PRUEBAS_CLIENTE_31.cjs; PRUEBAS_30.py (3), PRUEBAS_31.py (4), PRUEBAS_32.py (12), PRUEBAS_35.py (3), PRUEBAS_HTTP_38.py (3), PRUEBAS_39.py (7), PRUEBAS_HTTP_391.py (3). Todas pasaron. Algunas suites repiten casos de otras. No equivalen a 150 pruebas de extremo a extremo.
+- Sintaxis: JS nuevo y servidor Python correctos. Catálogo JSON: 878/878 fichas idénticas a 3.9.1. Los 2032 archivos de pwa/assets.json se abrieron con Pillow y tienen SHA-256 idéntico. No se han generado imágenes nuevas. 13 fichas carecen de demostración exacta.
+- Prueba Chromium intentada en servidor local temporal: ERR_BLOCKED_BY_ADMINISTRATOR. No se verificó render, instalación PWA, VoiceOver/TalkBack, zoom, ni funcionamiento en móvil físico. No se intentó eludir la política del entorno. No se compiló APK/IPA ni se desplegó el servidor.
+
+PENDIENTES BLOQUEANTES PARA 3.9.5 / 4.0
+Validación física con registros ficticios y adultos invitados, conservación de datos confirmados, alojamiento HTTPS, SMTP, respaldo remoto, auditoría independiente, revisión de accesibilidad y seguridad, licencias y revisión profesional de 878 fichas, 13 ilustraciones específicas, marca y revisión legal, pagos reales y publicación en tiendas. Reconocimiento fotográfico y cuentas profesionales siguen siendo diseños, no servicios operativos. Usar solo datos ficticios hasta superar los bloqueos. La nota comercial histórica de 6,3/10 no se sustituye por una nueva sin evidencia real.

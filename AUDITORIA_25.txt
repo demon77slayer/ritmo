@@ -1,0 +1,9 @@
+RITMO 2.5 — Cambio de equivalencia de masa
+Base: RITMO 2.4. No se modifican catálogo, almacenamiento, rutinas ni imágenes.
+La comparación aparece como detalle opcional del resumen final y del historial. Los tres ejemplos están siempre disponibles, no son logros ni metas.
+Referencias de masa:
+- Elefanta asiática: 2.500 kg, valor dentro del intervalo de 2.000–4.500 kg publicado por Ueno Zoo: https://www.tokyo-zoo.net/en/ueno/encyclopedia/asian-elephant/index.html
+- Autobús urbano: 12.000 kg, masa en vacío de una variante Dongfeng EQ6124CQN1: https://dongfeng.su/en/company/dongfeng-yulong-commercial-vehicle/city-bus.html
+- Embraer E190: 27.900 kg, masa operativa básica típica, manual de planificación aeroportuaria del fabricante: https://embraer.com/media/jwsj1u1u/e190apm_apm_190-1.pdf
+Las masas son orientativas, no equivalen a levantar un objeto entero.
+Pruebas: sintaxis JS y 12 comprobaciones de la función de equivalencias. Sin prueba visual de navegador.

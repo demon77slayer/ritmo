@@ -1,0 +1,53 @@
+RITMO 3.1 — PREPARACIÓN DE BETA PRIVADA, NO PUBLICACIÓN
+
+El ZIP funciona como antes en modo local: extrae todo, abre ABRIR_WINDOWS.bat
+(Python 3.10+), o python3 servidor_ritmo.py en macOS/Linux. La base anterior
+~/.ritmo30/ritmo.sqlite3 se mantiene. Exporta una copia desde Perfil antes de
+actualizar. El HTML directo sigue siendo invitado. El modo local no cifra
+por defecto: no uses datos sensibles reales en esta fase.
+
+La configuración Docker Compose + Caddy está diseñada para un entorno de
+pruebas privado, aún NO desplegado ni probado en Docker en este entorno.
+No se recomienda exponerlo al público. Hace falta un responsable adulto
+para cuentas de alojamiento, costes, seguridad y privacidad si procede.
+
+Requisitos futuros: dominio propio y DNS, servidor administrado, Docker
+Compose, revisión profesional del código y de licencias. Caddy termina TLS
+con un dominio válido y conserva sus certificados. La aplicación no publica
+su puerto directamente. Hay una segunda barrera de acceso HTTP Basic Auth
+además de las cuentas RITMO. Configurar el archivo .env a partir de .env.example,
+con valores propios; el secreto del proxy y la clave Fernet deben generarse
+con un generador criptográfico (secrets.token_urlsafe(48), Fernet.generate_key()).
+El hash de acceso privado se genera con caddy hash-password. No usar credenciales
+reutilizadas, no incluir .env en el ZIP ni compartir claves. La clave debe
+conservarse de forma segura fuera del servidor: sin ella los datos cifrados
+no pueden recuperarse. No enviar información personal a esta beta.
+
+Antes de cualquier despliegue: validar compose config, construir imagen,
+verificar Caddy y certificados, probar en red aislada, revisar dependencias,
+pruebas de carga, controles de privacidad y auditoría independiente. No abrir
+el acceso público hasta completar la lista. No hay dominio/hosting contratado.
+
+Copias: el script copia_servidor.py utiliza SQLite backup y comprueba la
+integridad y la posibilidad de descifrar las instantáneas. Ejecutar contra
+una base accesible con la clave correcta y una carpeta privada distinta de
+la base. Automatización externa y retención deben configurarse en el futuro.
+Verificar restauración en una instancia aislada antes de sustituir la base;
+no sobrescribir la base activa. Conservar también la clave separada de las
+copias. El alias, hashes de credenciales, fechas y metadatos de SQLite no
+están cifrados por la aplicación. Las instantáneas antiguas en archivos de
+copias o discos no se borran automáticamente al activar el cifrado.
+
+Sincronización: guardado automático con revisión, reintento cada 20 segundos,
+actualización desde el servidor si no hay sesión, borrador o diálogo abierto.
+No se mezcla automáticamente: exporta cambios si hay conflicto. Los cambios
+sin confirmar están en memoria y pueden perderse al cerrar a la fuerza.
+No hay correo, pagos, comunidad real ni almacenamiento multimedia en nube.
+
+Precios de prueba: 2,99/19,99/59,99 euros; no hay cobros. El indicador Plus es
+un modo de demostración editable; no acredita derechos de compra.
+
+Referencias de configuración:
+https://caddyserver.com/docs/automatic-https
+https://caddyserver.com/docs/caddyfile/directives/reverse_proxy
+https://cryptography.io/en/stable/fernet/

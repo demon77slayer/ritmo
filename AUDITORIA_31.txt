@@ -1,0 +1,22 @@
+RITMO 3.1 — AUDITORÍA Y ENTREGA
+Base: ZIP de RITMO 3.0. No se publica ni contrata alojamiento.
+
+Cambios:
+- Modo local mantiene ruta de la base y cuentas anteriores. Modo beta HTTPS requiere origen explícito, secreto del proxy y cifrado. Cookie Secure solo en beta HTTPS; HttpOnly, SameSite Strict; HSTS y Permissions-Policy. Caddy con autenticación privada adicional y puerto de aplicación interno. Dockerfile no root, compose con volumen persistente, recursos limitados y red privada. Configuración de ejemplo sin secretos.
+- Cifrado autenticado Fernet de instantáneas de cada cuenta, asociado al propietario. Clave externa obligatoria en modo beta. Migración de instantáneas previas y comprobación de clave al iniciar. Alias y metadatos de cuentas no cifrados. Modo local sin clave conserva comportamiento anterior. No es cifrado de extremo a extremo.
+- Respaldo SQLite consistente y verificación de integridad/descifrado. Script manual; automatización y retención externas pendientes.
+- Sincronización automática: reintento y lectura periódica cada 20 segundos; no descarga datos sobre sesión activa, borrador, diálogo abierto o cambios pendientes. Protección por revisión; no mezcla automática. Los cambios aún sin confirmar pueden perderse al cerrar a la fuerza. Vídeos no sincronizados.
+- Control de cuotas de plantillas en servidor: cinco nuevas rutinas Free, Plus demo sin cupo comercial, máximo técnico 300 filas en nuevas plantillas; conserva plantillas previas y permite reducción. Importar copias antiguas por encima del cupo a una cuenta nueva puede requerir Plus de demostración; exportar antes de migrar. Plus sigue siendo un indicador de prueba del cliente, sin derechos de compra reales. Se mantiene la validación del cliente.
+- Protección básica adicional de concurrencia, tiempo de espera, origen, cabeceras, secreto del proxy. No es una auditoría de seguridad exhaustiva.
+
+Pruebas realizadas:
+- PRUEBAS_27.cjs: 24/24 pruebas anteriores.
+- PRUEBAS_30.py: 3/3 casos de integración HTTP local (version actualizada).
+- PRUEBAS_31.py: 4/4 casos de integración HTTP con configuración simulada de proxy HTTPS, cifrado, clave incorrecta, aislamiento, revisión, copia/restauración, cuotas, migración. No se probó TLS real.
+- PRUEBAS_CLIENTE_31.cjs: flujo de cliente simulado, guardado, actualización desde otra ventana y protección de datos pendientes.
+- Sintaxis Python y JS y parseo YAML. Chromium real: ERR_BLOCKED_BY_ADMINISTRATOR. Docker/Caddy no instalados; no se ha construido imagen, validado Caddyfile ni comprobado HTTPS extremo a extremo.
+
+Pendiente antes de beta pública: revisión independiente de seguridad (XSS/handlers inline y CSP, límites exhaustivos de datos/abuso, gestión de sesiones, dependencias, privacidad y retención, derechos de planes reales), cifrado de volumen y gestión/rotación de claves, hosting/DNS, copia programada externa, pruebas reales en móviles, permisos/licencias comerciales, protección de menores y documentación legal. No recopilar datos sensibles reales en esta beta. Recuperación por correo pendiente; se conserva código de recuperación. 13 ilustraciones exactas y revisión profesional del catálogo pendientes. Pagos simulados 2,99/19,99/59,99 euros.
+Referencias de configuración: https://caddyserver.com/docs/automatic-https ; https://caddyserver.com/docs/caddyfile/directives/reverse_proxy ; https://cryptography.io/en/stable/fernet/ .
+
+2032 archivos gráficos comparados por SHA-256: idénticos a RITMO 3.0.

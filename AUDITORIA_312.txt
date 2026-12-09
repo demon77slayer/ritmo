@@ -1,0 +1,17 @@
+RITMO 3.9.12 BETA — Auditoría interna
+Base: ZIP real RITMO 3.9.11. Conservados los 2.317 archivos anteriores, con 878 fichas originales y 2.032 imágenes SHA-256 idénticas. No se eliminan IDs ni se alteran nombres guardados en historiales.
+
+BUSCADOR
+Orden inicial por lista editorial de ejercicios habituales (57 identificadores de referencia, más grupos de variantes y materiales; no ranking estadístico). Los demás se ordenan por categorías orientativas y alfabéticamente en empates. No se dispone de frecuencia real global. Cinco modos: habitual, personal (número de sesiones válidas, sin contar series sin confirmar), recientes (fichas consultadas), favoritos primero y A–Z. Filtro exclusivo de favoritos anterior conservado. Preferencia guardada en dispositivo, no sincronizada. Orden en modo simple/avanzado y combinado con filtros de músculo, material, modalidad, agarre, lateralidad, familia e ilustración según el modo previo. En agrupación avanzada, cada familia se ordena según su primera variante. Búsqueda sin tildes, tokens, nombres originales, alias y equivalencias; coincidencias aproximadas solo cuando no hay coincidencias directas con los filtros activos. Distancia de edición acotada (incluye transposición), aviso visible. No hay corrección semántica universal. Buscador de edición del historial también mejorado.
+
+REVISIÓN Y RENDIMIENTO
+Índice de 878 fichas precalculado, no se recompone el texto en cada consulta; se mantiene paginación. Sin métricas reales de carga en teléfonos. Revisión estructural: 0 grupos con nombre español normalizado repetido, 6 con nombre inglés repetido, 4 con slug repetido, las cuatro variantes ya agrupadas por familia. No se fusiona nada por riesgo de pérdida de historial. 34 nombres iguales a la forma inglesa; revisión terminológica y nuevos alias (no traducción certificada de cada ficha). Ver REVISION_CATALOGO.txt. Selector con etiqueta y tamaño mínimo 44 px, aviso de aproximación y estilos RITMO existentes. No es una auditoría visual integral.
+
+PRUEBAS
+23 comprobaciones nuevas JavaScript de aplicación; 2 pruebas nuevas HTTP/preparador nativo. 24 suites heredadas ejecutadas con salida 0 (incluida migración de caché 3.9.11). 12 casos experimentales heredados, salida 0. Demo: 11 pruebas nuevas de lógica, 4 de interacción DOM simulada, además de suites heredadas. No son pruebas en dispositivos físicos. Chromium bloquea navegación local con ERR_BLOCKED_BY_ADMINISTRATOR. No se elude el bloqueo. No se han probado instalaciones nativas, rendimiento móvil ni una beta en línea. Logs incluidos.
+
+DEMO
+Seis fichas de muestra, mismas claves de almacenamiento que antes. Orden y filtros de grupo/material, sinónimos y errores tipográficos, datos ficticios. No incluye catálogo completo, mapas de terceros, cuentas, servidor, cobros ni integraciones. No se ha publicado.
+
+PENDIENTES
+Validación física de iOS/Android, revisión profesional del catálogo y licencias, 13 ilustraciones exactas, auditoría externa de seguridad/accesibilidad, beta real, publicación y pagos. Sin nuevos servicios contratados ni publicidad. No se anuncian como disponibles Scan, Community, Professional, relojes ni widgets nativos. Sin puntuación comercial nueva.

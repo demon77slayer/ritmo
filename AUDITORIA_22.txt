@@ -1,0 +1,7 @@
+RITMO 2.2 — alcance de las pruebas
+
+28 comprobaciones JavaScript con DOM y almacenamiento simulados: catálogo, imágenes, modo sencillo y avanzado, mapa opcional, peso/repeticiones/duración/cardio, conversión segundos/minutos, validación, guardado, edición posterior sin duplicados, borrador aislado, cancelar, añadir/quitar ejercicios, restauración de preferencia. Resultado: 28 superadas.
+2030 recursos visuales referenciados verificados con PIL: 0 rutas ausentes; todos legibles. 865 fichas con imagen de ejecución; 13 pendientes.
+Sintaxis JS: node --check correcto.
+Prueba Chromium file://: ERR_BLOCKED_BY_ADMINISTRATOR; no se ha podido confirmar renderizado real. No se garantiza aún el comportamiento visual en un dispositivo real.
+La edición autónoma incrusta los recursos originales en el HTML y no requiere carpetas de imágenes. Se conservan las licencias y créditos en el ZIP.
