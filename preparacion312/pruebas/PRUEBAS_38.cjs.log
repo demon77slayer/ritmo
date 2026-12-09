@@ -1,0 +1,20 @@
+OK CSV comillas y comas
+OK Hevy agrupa y conserva duración
+OK Ejercicio desconocido no se asigna a otro
+OK Importación añade historial
+OK Reimportación no duplica
+OK Strong con punto y coma y conversión lb
+OK Strong metros y segundos
+OK Sesión inválida no se importa parcialmente
+OK Unidad ambigua bloqueada
+OK Fecha ISO
+OK Fecha inválida rechazada
+OK Copia persistida cifrada, sin texto plano
+OK Desbloqueo recupera revisión e historial
+OK Clave incorrecta rechazada
+OK Aislamiento criptográfico por ID
+OK Error de cuota no elimina última copia
+OK Detecta cambio de otra pestaña
+OK No sincroniza cuenta local sin verificar
+OK Acciones remotas bloqueadas sin autenticar
+TOTAL 19

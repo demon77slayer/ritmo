@@ -1,0 +1,25 @@
+OK Suma registros válidos, carga y repeticiones; no cuenta dos veces músculos
+OK Distribución por grupo exacta
+OK La sesión abierta excluye registros sin marcar
+OK Duración conocida en segundos
+OK No inventa duración
+OK Columna anterior y fecha disponibles
+OK Copiar referencia voluntaria no confirma registro
+OK El check actualiza el registro
+OK Etiqueta validada
+OK Grupo validado
+OK Copia conserva etiquetas
+OK Periodo inclusivo y anterior no se solapan
+OK Semana empieza lunes y agrupa fechas
+OK Barras y gráfico comparativo
+OK Accesos a paneles en interfaz
+OK Historial muestra etiquetas
+OK Nota por sesión guardada
+OK Nota sobrevive a restauración
+OK Error de guardado revierte campo y confirmación
+OK Editar una serie retira confirmación
+OK Finalizar vacío permite continuar sin borrar
+OK Vista de rutina sin activar cronómetro
+OK Gráfica de rutina usa datos conocidos
+OK Sin datos: estado vacío
+TOTAL 24

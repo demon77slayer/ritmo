@@ -1,0 +1,7 @@
+test_malformed_scalars396 (__main__.Test396.test_malformed_scalars396) ... ok
+test_valid_unicode396 (__main__.Test396.test_valid_unicode396) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.524s
+
+OK

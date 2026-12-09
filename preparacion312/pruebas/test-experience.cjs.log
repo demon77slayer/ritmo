@@ -1,0 +1,11 @@
+OK Los campos sin marcar no cuentan en la distribución
+OK Distribución usa registros confirmados
+OK Temporizador por plazo
+OK Pausa sobrevive al tiempo transcurrido
+OK Timer restaurado desde estado validado
+OK Informe mensual y ejercicio al finalizar
+OK Organización y favoritos
+OK Copia anterior sigue siendo compatible
+OK Carpeta inválida no se importa
+OK Temporizador inválido no se importa
+TOTAL 10

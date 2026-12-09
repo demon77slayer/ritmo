@@ -1,0 +1,19 @@
+OK Borrador persistente sin cronómetro
+OK Guardar plantilla
+OK Inicio y recarga
+OK Campos vacíos y inválidos rechazados
+OK Confirmar y calcular solo registros confirmados
+OK Fallo de almacenamiento no modifica estado ni copia
+OK Guardar sesión y mantener rutina
+OK Historial corrige sin duplicar
+OK Memoria individual por registro
+OK Actualizar plantilla explícitamente
+OK Guardar como nueva plantilla conserva original
+OK Límite de plantillas y datos corruptos
+OK Preferencias persistentes
+OK Migración desde demo anterior
+OK Lectura corrupta se bloquea, no sobrescribe
+OK Búsqueda tolera acentos
+OK Otra pestaña: se rechaza escritura obsoleta
+OK Importación: claves peligrosas y anidación se rechazan
+TOTAL 18

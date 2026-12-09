@@ -1,0 +1,33 @@
+OK Instalación precarga los treinta recursos del núcleo
+OK Actualización elimina solo cachés anteriores de RITMO
+OK Raíz y HTML usan el mismo núcleo
+OK No intercepta /api/me
+OK No intercepta /api/state
+OK No intercepta /admin32.html
+OK No intercepta /admin32.js
+OK No intercepta /privacidad32.html
+OK No intercepta /servidor_ritmo.py
+OK No intercepta /pwa/secret
+OK No intercepta /imagenes/a.png?x=1
+OK No intercepta escrituras privadas
+OK No cachea rangos parciales
+OK Estado inicial de biblioteca
+OK Caché de imágenes consultadas
+OK Descarga completa e informe
+OK Núcleo e ilustraciones abren sin red en simulación
+OK Imagen no descargada avisa, no inventa ni guarda sustituto
+OK Reintento no vuelve a descargar lo disponible
+OK Caché no contiene cuenta ni administración
+OK Reutiliza imagen de 3.5 sin nueva transferencia
+OK La caché anterior no permite acceder a API
+OK Actualización 3.9.1 conserva imagen sin red
+OK Actualización 3.9.4 conserva imagen sin red
+OK Actualización 3.9.5 conserva imagen sin red
+OK Actualización 3.9.6 conserva imagen sin red
+OK Conserva imagen de 3.9.7
+OK Conserva imagen de 3.9.8
+OK No intercepta laboratorio /laboratorio395.html
+OK No intercepta laboratorio /laboratorio395.js
+OK No intercepta laboratorio /api/lab395/state
+OK Aviso abre únicamente RITMO
+TOTAL 32

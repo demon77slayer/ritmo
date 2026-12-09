@@ -1,0 +1,8 @@
+test_release398 (__main__.Test398.test_release398) ... ok
+test_optional_metadata398 (__main__.Test398.test_optional_metadata398) ... ok
+test_native398 (__main__.Test398.test_native398) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.523s
+
+OK

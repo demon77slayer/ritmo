@@ -1,0 +1,9 @@
+test_cipher_revision_backup_restore (__main__.Beta.test_cipher_revision_backup_restore) ... ok
+test_limits (__main__.Beta.test_limits) ... ok
+test_migration (__main__.Beta.test_migration) ... ok
+test_proxy_cookie_and_origins (__main__.Beta.test_proxy_cookie_and_origins) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.580s
+
+OK

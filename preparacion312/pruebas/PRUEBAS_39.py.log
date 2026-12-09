@@ -1,0 +1,12 @@
+test_ack_retry39 (__main__.Sync39.test_ack_retry39) ... ok
+test_bad_draft39 (__main__.Sync39.test_bad_draft39) ... ok
+test_offsite39 (__main__.Sync39.test_offsite39) ... ok
+test_release_pages (__main__.Static39.test_release_pages) ... ok
+test_every_image39 (__main__.Static39.test_every_image39) ... ok
+test_preflight39 (__main__.Packaging39.test_preflight39) ... ok
+test_native_assets39 (__main__.Packaging39.test_native_assets39) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.935s
+
+OK

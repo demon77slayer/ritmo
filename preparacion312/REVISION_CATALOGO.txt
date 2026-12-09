@@ -1,0 +1,55 @@
+RITMO 3.9.12 — Revisión del catálogo (estructural y terminológica)
+878 fichas originales, sin eliminar o cambiar identificadores. No se certifican traducciones técnicas ni instrucciones.
+
+Coincidencias normalizadas por n: 0 grupos.
+Coincidencias normalizadas por en: 6 grupos.
+rep-back-extension: Extensión de Espalda (Peso corporal, familia: sin agrupar) / open-back-extensions: Extensión de espalda en silla romana (Silla romana, familia: sin agrupar)
+rep-l-sit: L-Sit (Dip station, familia: L-Sit en paralelas) / open-l-sit: L-sit en paralelas bajas (Paralelas bajas, familia: L-Sit en paralelas)
+rep-nordic-hamstring-curl: Curl Nórdico de Isquiotibiales (Glute ham developer, familia: Curl nórdico de isquiotibiales) / open-nordic-hamstring-curl: Curl nórdico con pies anclados (Anclaje, familia: Curl nórdico de isquiotibiales)
+Piernas10: Elevación de Talones Sentado (Seated calf raise machine, familia: Gemelos sentado) / open-seated-calf-raise: Elevación de gemelos sentado con mancuernas (Mancuernas, familia: Gemelos sentado)
+Brazos9: Skull Crusher (Barra, familia: sin agrupar) / open-skull-crushers: Press francés con barra Z (Barra Z, familia: sin agrupar)
+rep-suitcase-carry: Paseo del Maletín (Pesa rusa, familia: Paseo del maletín) / open-suitcase-carry: Paseo unilateral con mancuerna (Mancuernas, familia: Paseo del maletín)
+Coincidencias normalizadas por slug: 4 grupos.
+rep-l-sit: L-Sit (Dip station, familia: L-Sit en paralelas) / open-l-sit: L-sit en paralelas bajas (Paralelas bajas, familia: L-Sit en paralelas)
+rep-nordic-hamstring-curl: Curl Nórdico de Isquiotibiales (Glute ham developer, familia: Curl nórdico de isquiotibiales) / open-nordic-hamstring-curl: Curl nórdico con pies anclados (Anclaje, familia: Curl nórdico de isquiotibiales)
+Piernas10: Elevación de Talones Sentado (Seated calf raise machine, familia: Gemelos sentado) / open-seated-calf-raise: Elevación de gemelos sentado con mancuernas (Mancuernas, familia: Gemelos sentado)
+rep-suitcase-carry: Paseo del Maletín (Pesa rusa, familia: Paseo del maletín) / open-suitcase-carry: Paseo unilateral con mancuerna (Mancuernas, familia: Paseo del maletín)
+
+34 nombres coinciden con la denominación inglesa normalizada. No significa que sean errores; varios son términos de uso habitual. Se añaden alias de consulta sin alterar nombres históricos. Revisar individualmente:
+rep-back-lever: Back lever
+Core3: Bird-Dog
+rep-burpees: Burpees
+rep-clean: Clean
+rep-clean-and-jerk: Clean and Jerk
+rep-cocoons: Cocoons
+Core4: Crunches
+Core2: Dead Bug
+rep-drag-curl: Drag Curl
+rep-dragon-flag: Dragon Flag
+rep-flutter-kicks: Flutter Kicks
+rep-front-lever: Front Lever
+Piernas11: Hack Squat
+rep-human-flag: Human Flag
+rep-inchworm: Inchworm
+rep-jefferson-curl: Jefferson curl
+rep-l-sit: L-Sit
+rep-mountain-climbers: Mountain Climbers
+rep-muscle-snatch: Muscle Snatch
+rep-muscle-ups: Muscle-Ups
+Pecho7: Pec Deck
+Pecho8: Push-Up
+rep-rack-pull: Rack Pull
+rep-sissy-squat: Sissy Squat
+rep-ski-erg: SkiErg
+Brazos9: Skull Crusher
+Piernas12: Step Ups
+rep-superman: Superman
+rep-thruster: Thruster
+rep-toes-to-bar: Toes to Bar
+rep-trx-y-fly: TRX Y-Fly
+rep-v-ups: V-Ups
+rep-wall-ball: Wall Ball
+rep-worlds-greatest-stretch: World's Greatest Stretch
+
+Campos vacíos: n: 0, en: 0, slug: 0, equipment: 0, equipmentGroup: 0, g: 0, desc: 0, steps: 0
+Conservar las cuatro familias compartidas; los dos pares restantes tienen variantes de equipo. Pendiente confirmar equivalencias técnicas. No se fusiona ni borra historial.
