@@ -1,0 +1,11 @@
+const a=require('node:assert/strict'),c=require('./core.js');let n=0;function test(label,fn){fn();n++;console.log('OK '+label)}let s=c.initial(),now=new Date(2026,11,5,12).getTime();s.active=c.newSession(s.routines[0],now);
+test('Los campos sin marcar no cuentan en la distribución',()=>a.deepEqual(c.groups398([s.active]),{}));
+test('Distribución usa registros confirmados',()=>{s.active.items[0].rows[0]={w:'2',r:'3',done:true};a.deepEqual(c.groups398([s.active]),{Pecho:1})});
+test('Temporizador por plazo',()=>{c.editTimer398(s.active,'start',90,now);a.equal(c.remaining398(s.active.timer,now+30000),60)});
+test('Pausa sobrevive al tiempo transcurrido',()=>{c.editTimer398(s.active,'pause',0,now+30000);a.equal(c.remaining398(s.active.timer,now+100000),60)});
+test('Timer restaurado desde estado validado',()=>{let st={getItem:k=>k===c.KEY?JSON.stringify(s):null};a.equal(c.load(st).state.active.timer.left,60)});
+test('Informe mensual y ejercicio al finalizar',()=>{c.finishState(s,'keep',now+120000);a.equal(c.month398(s,'2026-12').list.length,1);a.equal(c.exercise398(s,0)[0].reps,3);a.equal(s.history[0].timer,undefined)});
+test('Organización y favoritos',()=>{c.editExp(s,x=>{x.folders.push({id:'demo',name:'Demo'});x.assign.push({routine:'sample',folder:'demo'});x.fav=[0]});a(c.validExperience(s.experience));c.validate(s)});
+test('Copia anterior sigue siendo compatible',()=>{a(c.validate(c.initial()));a.equal(c.exp(c.initial()).folders.length,0)});
+test('Carpeta inválida no se importa',()=>a.throws(()=>c.validate({...s,experience:{...c.exp(s),assign:[{routine:'sample',folder:'bad'}]}})));
+test('Temporizador inválido no se importa',()=>{let x=c.initial();x.active=c.newSession(x.routines[0]);x.active.timer={state:'bad',left:0,end:0};a.throws(()=>c.validate(x))});console.log('TOTAL '+n);

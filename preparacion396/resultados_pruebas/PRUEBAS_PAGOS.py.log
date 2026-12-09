@@ -1,0 +1,11 @@
+test_conflict_no_fake_real (__main__.PaymentLab.test_conflict_no_fake_real) ... ok
+test_duplicate_and_out_of_order (__main__.PaymentLab.test_duplicate_and_out_of_order) ... ok
+test_lifetime_revocation (__main__.PaymentLab.test_lifetime_revocation) ... ok
+test_no_access_without_fixture (__main__.PaymentLab.test_no_access_without_fixture) ... ok
+test_pending_expiration (__main__.PaymentLab.test_pending_expiration) ... ok
+test_prices (__main__.PaymentLab.test_prices) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

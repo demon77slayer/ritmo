@@ -1,0 +1,68 @@
+/* RITMO 3.9.13: shared mobile-first shell; same application and state everywhere. */
+:root { --ritmo-nav-space: 80px; --ritmo-gutter: 14px; }
+html { min-width: 0; scroll-padding-top: 85px; scroll-padding-bottom: calc(var(--ritmo-nav-space) + env(safe-area-inset-bottom, 0px)); -webkit-text-size-adjust: 100%; }
+body, main, #view, .panel, .record22, .set-card22, .session24 { min-width: 0; }
+main { width: 100%; max-width: 700px; padding: 14px max(var(--ritmo-gutter), env(safe-area-inset-right, 0px)) calc(var(--ritmo-nav-space) + 32px + env(safe-area-inset-bottom, 0px)) max(var(--ritmo-gutter), env(safe-area-inset-left, 0px)); }
+main > header { padding: calc(10px + env(safe-area-inset-top, 0px)) 0 10px; top: 0; background: var(--bg); margin: 0 0 10px; }
+main > header .logo { white-space: nowrap; }
+#account-status30 { overflow-wrap: anywhere; }
+#view h1 { font-size: clamp(24px, 6vw, 32px); line-height: 1.15; }
+#view h2, dialog h2, #view h3 { overflow-wrap: anywhere; }
+#view .panel, dialog .panel { overflow-wrap: anywhere; }
+button, input, select, textarea, summary { touch-action: manipulation; }
+button, select { white-space: normal; }
+#nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 700px; margin: auto; gap: 2px; padding: 6px max(5px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(5px, env(safe-area-inset-left, 0px)); background: var(--bg); border-top: 1px solid var(--line); }
+#nav button { width: 100%; max-width: none; min-height: 54px; padding: 5px 1px; border-radius: 12px; font-size: 11px; line-height: 1.25; }
+#nav button span { font-size: 23px; line-height: 1; margin: 0 auto 5px; }
+#nav button[aria-current=page] { background: var(--panel); text-decoration: none; box-shadow: inset 0 2px var(--accent); }
+#nav button:focus-visible { outline-offset: -3px; }
+#view .catalog-card { display: grid; grid-template-columns: 56px minmax(0, 1fr) 44px; align-items: center; gap: 9px; }
+.catalog-card .photo-button22 { padding: 0; min-height: 44px; width: 56px; }
+.catalog-card .photo-button22 .thumb { width: 56px; height: 56px; }
+.catalog-card .catalog-name { width: 100%; min-height: 48px; text-align: left; overflow-wrap: anywhere; }
+.catalog-card .catalog-name strong, .catalog-card .catalog-name small { white-space: normal; overflow-wrap: anywhere; }
+.catalog-card .addbtn { width: 44px; min-height: 44px; padding: 5px; }
+#view .rep-filters select, #view .search312 select { width: 100%; min-width: 0; }
+.log-head397, .log-row397, .large38 .log-row397 { grid-template-columns: minmax(31px, .7fr) minmax(57px, 1.35fr) minmax(43px, 1fr) minmax(41px, .9fr) 44px; gap: 4px; }
+.log-row397 { padding: 5px 1px; }
+.log-row397 .previous397 { min-height: 44px; line-height: 1.2; }
+.log-row397 .check397 { width: 44px; min-height: 44px; cursor: pointer; }
+.log-row397 .check397 input { flex: none; }
+.log397 { max-width: 100%; }
+.tools397 button, .savebar22 button, .rest-actions21 button { min-height: 44px; }
+.metrics24 .metric24, .cards397 > div, .dashmetric { min-width: 0; overflow-wrap: anywhere; }
+.muscle-map-wrap18, .radar397, .muscle-map20, .rep-stage, .poses22, .anatomy-real { max-width: 100%; min-width: 0; }
+#view img, dialog img, #view svg, dialog svg { max-width: 100%; }
+.poses22 img, .rep-stage img { object-fit: contain; }
+.chart397, .table394, .chiprow, .sheet-tabs { max-width: 100%; }
+.chart397, .table394, .chiprow { overscroll-behavior-x: contain; }
+@media (max-width: 600px) {
+  :root { --ritmo-gutter: 12px; }
+  main { padding-top: 0; }
+  #view .panel, dialog .panel { padding: 12px; border-radius: 16px; }
+  #view button:not(.done24), dialog button:not(.done24), #view select, dialog select, #view input:not([type=checkbox]):not([type=radio]), dialog input:not([type=checkbox]):not([type=radio]) { min-height: 44px; }
+  input:not([type=checkbox]):not([type=radio]), textarea, select { font-size: 16px !important; }
+  .log-row397 input, .log-row397 select { padding: 5px 1px; }
+  .log-row397 .previous397 { font-size: 11px; padding: 4px 1px; }
+  .log-row397 .check397 input { width: 24px; height: 24px; }
+  .sheet-tabs { display: flex; flex-wrap: wrap; gap: 5px; }
+  .sheet-tabs button { flex: 1 1 28%; min-width: 0; min-height: 44px; }
+  dialog[open] { position: fixed; inset: auto 0 0; margin: 0; width: 100%; max-width: none; max-height: 88vh; max-height: min(91dvh, calc(100dvh - env(safe-area-inset-top, 0px) - 12px)); padding: 16px max(12px, env(safe-area-inset-right, 0px)) calc(18px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px)); border-radius: 22px 22px 0 0; overscroll-behavior: contain; }
+  dialog .rep-stage img, dialog .motionframe img { max-height: min(320px, 43dvh); height: auto; object-fit: contain; }
+  .exp-grid398, .cards397 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .search312 small { font-size: 12px; }
+  #nav button { font-size: 11px; }
+  html[data-r391density=amplio] #view .panel, html[data-r391density=amplio] dialog .panel { padding: 16px; }
+}
+@media (max-width: 360px) {
+  :root { --ritmo-gutter: 8px; }
+  #view .panel, dialog .panel { padding: 10px; }
+  #view .catalog-card { grid-template-columns: 48px minmax(0, 1fr) 44px; gap: 6px; }
+  .catalog-card .photo-button22, .catalog-card .photo-button22 .thumb { width: 48px; height: 48px; }
+  .log-head397, .log-row397, .large38 .log-row397 { grid-template-columns: minmax(30px,.65fr) minmax(54px,1.3fr) minmax(40px,1fr) minmax(38px,.9fr) 44px; min-width: 0; gap: 3px; }
+  .log-head397 { font-size: 10px; }
+  .large38 #nav button, #nav button { font-size: 10px; }
+  .exp-grid398 { grid-template-columns: 1fr; }
+}
+@media (max-height: 500px) and (orientation: landscape) { main > header { position: static; } dialog[open] { max-height: 94dvh; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }

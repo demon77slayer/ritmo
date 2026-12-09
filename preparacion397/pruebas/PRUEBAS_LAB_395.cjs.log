@@ -1,0 +1,13 @@
+OK 56 componentes finitos
+OK identidad descriptor y distancia
+OK coincidencia exacta de referencia
+OK ambigüedad no se vende como identificación
+OK referencia no válida rechazada
+OK sin referencias rechazado
+OK adaptador ficticio normaliza tiempo y descarta campos sensibles
+OK no duplica origen e id
+OK rechaza registros no ficticios
+OK rechaza fuente ajena
+OK rechaza rango inválido
+OK rechaza fechas sin zona o id no sintético
+TOTAL 12

@@ -1,0 +1,17 @@
+test_cipher_revision_backup_restore (PRUEBAS_31.Beta.test_cipher_revision_backup_restore) ... ok
+test_limits (PRUEBAS_31.Beta.test_limits) ... ok
+test_migration (PRUEBAS_31.Beta.test_migration) ... ok
+test_proxy_cookie_and_origins (PRUEBAS_31.Beta.test_proxy_cookie_and_origins) ... ok
+test_cipher_revision_backup_restore (__main__.NewBeta.test_cipher_revision_backup_restore) ... ok
+test_email_delivery_failure_and_backup_rotation (__main__.NewBeta.test_email_delivery_failure_and_backup_rotation) ... ok
+test_email_verified_only_and_one_time (__main__.NewBeta.test_email_verified_only_and_one_time) ... ok
+test_invite_and_admin (__main__.NewBeta.test_invite_and_admin) ... ok
+test_limits (__main__.NewBeta.test_limits) ... ok
+test_migration (__main__.NewBeta.test_migration) ... ok
+test_proxy_cookie_and_origins (__main__.NewBeta.test_proxy_cookie_and_origins) ... ok
+test_report_and_revoke (__main__.NewBeta.test_report_and_revoke) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.394s
+
+OK

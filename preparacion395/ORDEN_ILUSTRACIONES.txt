@@ -1,0 +1,18 @@
+13 fichas sin demostración exacta · orden de revisión y encargo, no dibujos validados.
+
+Fichas pendientes de ilustración exacta (no sustituir por una variante incorrecta):
+- Curl bayesiano en polea (ritmo-bayesian-cable-curl)
+- Cierre de pinza de mano (ritmo-hand-gripper)
+- Remo alto unilateral en polea (ritmo-single-arm-cable-high-row)
+- Aperturas de pecho en anillas (ritmo-ring-chest-fly)
+- Extensión de tríceps sentado en polea (ritmo-seated-cable-overhead-triceps)
+- Press de pecho tumbado en máquina (ritmo-supine-machine-chest-press)
+- Jalón unilateral arrodillado en polea (ritmo-kneeling-one-arm-lat-pulldown)
+- Extensión de tríceps sobre cabeza con banda (ritmo13-band-overhead-triceps)
+- Cuerdas de batalla: ondas alternas (ritmo13-battle-rope-alternating)
+- Curl femoral tumbado en polea (ritmo13-cable-lying-leg-curl)
+- Curl inverso en polea (ritmo13-cable-reverse-curl)
+- Paseo frontal con pesas rusas (ritmo13-kettlebell-front-rack-carry)
+- Trote suave en el sitio (ritmo13-spot-jogging)
+
+Para cada ficha: comprobar la variante exacta con profesional, confirmar material y postura, revisar secuencia, evitar confundir con variantes similares, documentar licencia comercial y atribución, integrar y probar en móvil. Las referencias alternativas de los archivos locales no se consideran exactas por similitud de nombre.

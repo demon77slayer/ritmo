@@ -1,0 +1,2 @@
+/* Keep focus visible and avoid clipping at narrow widths. */
+#checkpoint39{margin-bottom:6px}a:focus-visible,button:focus-visible{outline-offset:3px}input[type=checkbox]{accent-color:var(--accent)}.done24{min-width:32px;min-height:32px} @media(max-width:360px){.panel{padding:10px} .row.wrap{gap:6px} .panel p{overflow-wrap:anywhere}} @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

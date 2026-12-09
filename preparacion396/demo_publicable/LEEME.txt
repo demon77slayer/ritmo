@@ -1,0 +1,5 @@
+RITMO 3.9.6 — DEMO ESTÁTICA REDUCIDA
+Subir únicamente index.html (o esta carpeta descomprimida, con index.html en la raíz) a un alojamiento estático autorizado. No subir el ZIP completo de RITMO: contiene servidor, documentación privada y recursos sujetos a revisión de licencias.
+Abrir el enlace HTTPS generado con Safari (iPhone) o Chrome (Android). No se necesita cuenta de RITMO, no hay pagos ni formularios conectados. No es un APK ni la aplicación completa. La demo conserva datos ficticios localmente si el navegador permite almacenamiento. No se garantiza la reapertura sin conexión.
+Usar solo datos inventados; no realizar ejercicio para probar. No introducir nombres reales, contraseñas, datos de salud o tarjetas. La demo no incluye instrucciones de ejecución ni imágenes de terceros. Las opiniones solo se descargan si el participante lo solicita y decide compartirlas. El alojamiento puede registrar datos técnicos de acceso.
+No se ha publicado ni verificado físicamente. Si se requiere una cuenta de alojamiento, debe gestionarse conforme a sus condiciones con un adulto responsable autorizado. No contratar servicios de pago para esta demo.

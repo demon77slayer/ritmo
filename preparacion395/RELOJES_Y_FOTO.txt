@@ -1,0 +1,16 @@
+RITMO 3.9.5 · EXPERIMENTOS NO DISPONIBLES COMERCIALMENTE
+
+FOTO
+El laboratorio compara descriptores locales de imágenes de referencia aportadas por el probador: histograma de colores, luminancia y bordes por cuadrantes. No hay un modelo de detección entrenado. La similitud no identifica una máquina ni determina que un ejercicio sea adecuado. No se usa el catálogo RepDB u otros dibujos para entrenar un modelo. No solicita cámara, no envía fotos, no persiste fotos ni descriptores y no autoriza uso de fotografías con personas. La prueba usa matrices de colores sintéticas; no demuestra precisión sobre máquinas reales. Para investigación futura, recolectar material autorizado, sin personas, de máquinas de fabricantes diversos; revisar las licencias y dividir por máquina/gimnasio, no por fotograma. Medir errores y abstenciones con un conjunto independiente, documentar condiciones, exigir confirmación humana, no sugerir ejercicio automáticamente. Hasta entonces, no anunciar reconocimiento fotográfico.
+
+PROFESIONALES
+El laboratorio usa una base local distinta, alias lab_ ficticios, invitaciones con destinatario y caducidad 15 min, consentimiento explícito, rol experimental autodeclarado, revocación por cualquiera de las partes y etiquetas de plantilla ficticias. No puede leer historiales, sensaciones ni salud de terceros. No constituye acreditación profesional, portal de clientes reales ni asignación de entrenamientos. Antes de producción: verificación de profesionales, diseño de roles autorizados, consentimiento granular, exportación y borrado, trazabilidad mínima de permisos, límite de abuso, auditoría independiente, revisión de tratamiento de datos, interfaz accesible y pruebas de revocación y separación de clientes. No usar con clientes reales ni menores. La ruta experimental está desactivada por defecto, denegada con origen público y excluida de la caché y las aplicaciones nativas.
+
+RELOJES
+Existe un contrato JSON ficticio (ritmo-wearable-lab v1) y un normalizador en memoria que solo extrae origen, id y fechas. No se conecta a ningún SDK ni sensor. No usa pulsaciones, peso, calorías, rutas ni otros datos biométricos. No cambia el historial ni sube datos. No hay APK/IPA, app watchOS, Wear OS ni sincronización de dispositivos. El contrato se prueba con registros ficticios. El futuro puente requiere aprobación de alcance, consentimiento por tipo de dato, revocación, minimización, almacenamiento seguro, deduplicación, confirmación de usuario y verificación en dispositivos reales. En iOS estudiar HealthKit con autorización mínima de lectura de entrenamientos; en Android estudiar Health Connect, permisos de ejercicio y comprobación de permisos revocados. No pedir permisos de fondo, ubicación u otros sensores para este alcance. No iniciar sesiones de ejercicio del reloj desde el laboratorio. El trabajo futuro requiere un proyecto firmado, SDK y auditoría; no anunciar integración hasta comprobarla.
+
+Referencias oficiales consultadas (04/12/2026):
+https://developer.apple.com/documentation/healthkit/setting-up-healthkit
+https://developer.apple.com/documentation/healthkit/authorizing-access-to-health-data
+https://developer.android.com/health-and-fitness/health-connect/experiences/workouts
+https://developer.apple.com/app-store/review/guidelines/es/

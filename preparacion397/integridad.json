@@ -1,0 +1,16 @@
+{
+  "catalogo": 878,
+  "imagenes_identicas": 2032,
+  "archivos_identicos": 2187,
+  "modificados": [
+    "RITMO/ABRIR_RITMO.html",
+    "RITMO/PRUEBAS_30.py",
+    "RITMO/PRUEBAS_HTTP_391.py",
+    "RITMO/PRUEBAS_PWA_35.cjs",
+    "RITMO/beta39.html",
+    "RITMO/nativo39/preparar.py",
+    "RITMO/servidor_ritmo.py",
+    "RITMO/sw.js"
+  ],
+  "eliminados": []
+}

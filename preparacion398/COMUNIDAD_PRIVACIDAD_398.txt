@@ -1,0 +1,11 @@
+RITMO EXPERIENCE | Diseño de comunidad futura — NO DISPONIBLE
+La sección anterior de comunidad se conserva como demostración local ficticia, accesible desde Perfil. No hay publicación de perfiles, mensajes, comentarios, seguidores reales ni transmisión a terceros. No se crea un servicio social nuevo. No se activa cámara, localización, contactos ni relojes. No se ofrece venta de funciones experimentales.
+
+Requisitos antes de desarrollar un servicio real:
+- Perfil privado por defecto; compartir una plantilla requiere acción explícita y vista previa del archivo. Compartir nunca incluye historial, notas privadas, medidas, identidad de clientes ni cargas por defecto.
+- Separar datos privados de cualquier futuro contenido publicado. Aplicar autorización de servidor por recurso en todas las consultas y escrituras. No fiarse de un identificador o rol indicado por el cliente.
+- Solicitud, aceptación y revocación para vínculos autorizados. Bloquear y denunciar sin avisar al usuario bloqueado. Cierre y revocación de vínculos; acceso a historial solo con permisos específicos y revisión independiente, no por ser seguidor.
+- Evitar clasificaciones físicas, comparación de cuerpos, metas obligatorias, rachas punitivas, mensajes no solicitados y publicación de información de salud. Mantener el acceso a funciones privadas sin cuenta social.
+- Moderación: reglas, canal de denuncias, revisión humana, proceso de apelación, medidas ante abuso, límites de solicitudes y pruebas de accesos cruzados. Antes de activar la comunidad, verificar capacidad real de moderación y tratamiento adecuado de menores, privacidad y requisitos de edad/consentimiento.
+- Revisión jurídica y de seguridad independiente, minimización de datos y plazos de retención documentados, eliminación y exportación verificadas, análisis de amenazas y pruebas con adultos y datos ficticios. El prototipo no autoriza a recopilar datos de menores ni de clientes reales.
+- Las pruebas internas de 3.9.5 continúan en el laboratorio separado. No existe red social online, beta pública, integración de pagos, marketing contratado ni servicio profesional en producción.

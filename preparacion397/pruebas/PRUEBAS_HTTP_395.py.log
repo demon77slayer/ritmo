@@ -1,0 +1,8 @@
+test_01_experimental_isolation (__main__.Lab395.test_01_experimental_isolation) ... ok
+test_02_permissions_invitation_revocation (__main__.Lab395.test_02_permissions_invitation_revocation) ... ok
+test_03_gzip (__main__.Lab395.test_03_gzip) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.469s
+
+OK

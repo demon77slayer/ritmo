@@ -1,0 +1,13 @@
+RITMO 3.9.5 · PREPARACIÓN COMERCIAL SIN COBROS
+Los precios siguen en modo demostración: 2,99 €/mes, 19,99 €/año y 59,99 € pago único. La lógica aislada pagos_lab.py prueba expiración, renovación hipotética, reembolso, revocación y duplicación. No es un verificador de recibos, no hay proveedor conectado, endpoints de pago ni transacciones. El estado Plus del prototipo permanece de prueba; no debe interpretarse como compra válida. No se cambia el historial al bajar de plan.
+
+Antes de integrar un proveedor: revisión legal y de sostenibilidad de acceso de por vida; responsable adulto autorizado para contratos, cuentas de desarrollador, tarifas y fiscalidad; inventario de productos, precios por país y condiciones; consentimiento y confirmación de compra; validación del recibo firmado en servidor con API de proveedor, vinculación segura de recibo a cuenta, notificaciones verificadas, deduplicación, reembolso, restauración de compra, estado pendiente/cancelado, renovación y revocación. No confiar en campos plus/plan enviados por el cliente para producción. Realizar pruebas oficiales solo en sandbox con entorno y credenciales de prueba separados, nunca un pago de dinero real para validar el prototipo. No publicar ni contratar servicios sin autorización. No hay alta de productos, cuenta de tienda, fichas enviadas ni campañas contratadas.
+
+Borradores de tienda previos: FICHA_TIENDAS_39.txt. Retirar funciones experimentales de las fichas y capturas hasta validarlas. Revisar privacidad, eliminación de cuenta, accesibilidad, clasificación de edad, soporte, derechos de contenido y declaraciones de datos antes de enviar. Para cuentas personales de Google Play creadas después de 13/11/2023, la ayuda oficial exige prueba cerrada de al menos 12 probadores durante 14 días consecutivos antes de solicitar producción. No se ha ejecutado. Revisar requisito concreto de la cuenta cuando exista.
+
+Referencias oficiales consultadas (04/12/2026):
+https://developer.apple.com/documentation/storekit/testing-in-app-purchases-with-sandbox
+https://developer.android.com/google/play/billing/test?hl=es
+https://developer.android.com/google/play/billing
+https://support.google.com/googleplay/android-developer/answer/14151465
+https://developer.apple.com/app-store/review/guidelines/es/
