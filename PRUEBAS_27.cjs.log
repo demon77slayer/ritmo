@@ -1,0 +1,25 @@
+OK Catálogo y render inicial
+OK No inicia sesión sin rutina guardada
+OK Añadir desde catálogo crea borrador no cronometrado
+OK Borrador recuperable tras recargar
+OK Guardar rutina no inicia tiempo
+OK Inicio explícito y contador
+OK Confirmación de serie y recuperación exacta
+OK Finalizar conserva historial y rutina
+OK Cuatro duplicados hasta cinco en Free
+OK Sexta rutina, duplicar e importar bloqueados
+OK Editar rutina existente con Free lleno
+OK Plus demo y precios
+OK Bajada a Free conserva seis rutinas e historial
+OK Límite técnico: frontera 299/300/301 en borrador
+OK Ejercicios sin límite aparte del presupuesto de registros
+OK Importación compartida aplica frontera técnica
+OK Importación Plus bajo límite
+OK Sesión activa respeta límite de capacidad
+OK Restauración copia conserva borrador, plan e historial
+OK Restauración sesión con cronómetro y confirmaciones
+OK Migración sesión libre antigua no activa reloj
+OK Error de almacenamiento revierte cambios
+OK Conserva rutinas antiguas por encima de capacidad
+OK No se puede duplicar al finalizar si Free lleno; guardar sesión sí
+TOTAL 24

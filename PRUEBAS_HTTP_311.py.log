@@ -1,0 +1,9 @@
+test_two_clients311 (__main__.Connect311.test_two_clients311) ... ok
+test_metadata311 (__main__.Connect311.test_metadata311) ... ok
+test_assets311 (__main__.Static311.test_assets311) ... ok
+test_native311 (__main__.Static311.test_native311) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.360s
+
+OK

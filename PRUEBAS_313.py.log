@@ -1,0 +1,10 @@
+test_all_images (__main__.Mobile313.test_all_images) ... ok
+test_full_shell (__main__.Mobile313.test_full_shell) ... ok
+test_no_private_routes (__main__.Mobile313.test_no_private_routes) ... ok
+test_private (__main__.Mobile313.test_private) ... ok
+test_mobile_shell (__main__.Static313.test_mobile_shell) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.576s
+
+OK
